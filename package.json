@@ -1,0 +1,21 @@
+{
+  "name": "chao-peng-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node src/preview.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.0",
+    "@fontsource/instrument-serif": "5.3.0",
+    "bibtex-parse": "2.1.0",
+    "marked": "18.0.5",
+    "yaml": "2.9.0"
+  }
+}

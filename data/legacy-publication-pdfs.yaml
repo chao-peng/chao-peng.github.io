@@ -1,0 +1,125 @@
+# Frozen paper downloads from chao-peng/chao-peng.github.io at d1c244c.
+# Paths are relative to publication/. Each alias serves the exact bytes of its source.
+
+- source: "acl25/acl25.pdf"
+  sha256: 0bcf39fb3d159ed40a80daabc326aec1884be1358e09d5138f879e9f3b6e8738
+  aliases:
+    - "acl25-copy-2/acl25.pdf"
+    - "acl25-copy/acl25.pdf"
+    - "acl25/arxiv24SoRFT.pdf"
+    - "arxiv24sorft/arxiv24SoRFT.pdf"
+    - "ase25/acl25.pdf"
+    - "ase25industry/acl25.pdf"
+    - "esem25/acl25.pdf"
+    - "fse25industry/acl25.pdf"
+    - "sigir25short/acl25.pdf"
+- source: "apsec19a/apsec19a.pdf"
+  sha256: 173b24a7da00a8405002cf19bc71320a5854a7981eca6e5730985016ebf6c6d5
+- source: "apsec19b/apsec19b.pdf"
+  sha256: b4e882e585fb5fbe392e5e8bb59e72c5777b069a0b6722afc9f37e5a5eb834da
+- source: "arxiv24benchmark/arXiv24Benchmark.pdf"
+  sha256: dbdecce5a22624ca815f27117eb3d889d48bcaaee58bf2d4a463fafe2092ffcd
+- source: "arxiv24contextmodule/arXiv24ContextModule.pdf"
+  sha256: 03ecb96127e0bba3547c9208e93b2c5e5e793ba342af33b50c192792b7ad9e52
+- source: "arxiv24coreqa/arXiv24CoReQA.pdf"
+  sha256: 1bdfa8e1f07befb3ffeda26834fb5042fc6ba60426357aaf0aa8fcc2c2ec4e48
+  aliases:
+    - "arxiv24coreqa/arxiv24coreqa.pdf"
+- source: "arxiv24empirical/arXiv24Empirical.pdf"
+  sha256: 633354495cb4b0dc3da772784354c4c5c95ee4c51f19738b734fd1767f2ef8b0
+- source: "arxiv24marscodeagent/arXiv24MarsCodeAgent.pdf"
+  sha256: 3582b057d3f5952c6200f834a87636641d55f2b7a76133ecd2312f2fcffc1bb2
+  aliases:
+    - "arxiv25traeagent/arXiv24MarsCodeAgent.pdf"
+- source: "arxiv24repo2run/arxiv24Repo2Run.pdf"
+  sha256: 3b5485a7759688cc6c2834f4ebf233954eeae0a408070e3f31d94be5debb7320
+- source: "arxiv25safe/arXiv25Safe.pdf"
+  sha256: fd7dc0c9487c74e90f313cff4f9c3187e91d6e2dfd761eca84fb5a7154ae39b3
+- source: "arxiv25traeagent/arXiv25TraeAgent.pdf"
+  sha256: 14c484acc76c08a70a0db90bc2179a0d63d90360d28c414df2872b8ff4929306
+  aliases:
+    - "arxiv25safe/arXiv25TraeAgent.pdf"
+    - "arxiv25tooltrain/arXiv25TraeAgent.pdf"
+    - "arxiv25traeagent-copy-2/arXiv25TraeAgent.pdf"
+    - "arxiv25traeagent-copy/arXiv25TraeAgent.pdf"
+    - "arxiv25traeagent/2507.23370v1.pdf"
+- source: "ase22/ase22.pdf"
+  sha256: 41113571e9798ae100b8aa0db31f5474ca5895bec31607954ef6f32fe406c331
+  aliases:
+    - "arxiv24aegis/ase22.pdf"
+    - "arxiv24benchmark/ase22.pdf"
+    - "arxiv24contextmodule/ase22.pdf"
+    - "arxiv24coreqa/ase22.pdf"
+    - "arxiv24empirical/ase22.pdf"
+    - "arxiv24gooracle/ase22.pdf"
+    - "arxiv24marscodeagent/ase22.pdf"
+    - "arxiv24repomastereval/ase22.pdf"
+- source: "ase23/ase23.pdf"
+  sha256: cf253016bfcb125be5d6ad76856058304181bdbfffda7340d669586f722be99d
+- source: "ase24nier/ase24nier.pdf"
+  sha256: 44e33489315f2788948bd06fa655fe0e5d34e287954196248677a8f17881e745
+- source: "ase25/ase25.pdf"
+  sha256: 93e998bf631370a84bf4abab4496193bdf6b19c3842c2d2fea2db08f3d1912b5
+- source: "ase25industry/ase25industry.pdf"
+  sha256: 7afb678223445317d33379c28a813333e225bb7120016995c4b68efef6b72755
+  aliases:
+    - "arxiv24repomastereval/arxiv24RepoMasterEval.pdf"
+    - "ase25/ase25industry.pdf"
+    - "ase25industry-copy/ase25industry.pdf"
+    - "ase25industry/arxiv24RepoMasterEval.pdf"
+- source: "coling25/coling25.pdf"
+  sha256: 40e43b7ffc0f6e23ff1ec000c38e5d92de00cd9b8efe17fc6768ada9cb41e7cb
+  aliases:
+    - "icse25seip/coling25.pdf"
+- source: "ease23/ease23.pdf"
+  sha256: 4f8be210c389c2084bab0c2bb35736c62b2d2e81a42bfa10e909d930b8c0c872
+  aliases:
+    - "coling25/ease23.pdf"
+- source: "esem21/esem21.pdf"
+  sha256: 6dbd2edfebe8f8661abaec7c785822a0590a267cf3f530e2befa38a3ba1ec49e
+- source: "esem25/esem25.pdf"
+  sha256: 014465c920eb305bdeffe78cf95abfc52a3e592909f4c410f34837af2a166573
+  aliases:
+    - "arxiv24gooracle/arXiv24GoOracle.pdf"
+    - "e/arXiv24GoOracle.pdf"
+    - "esem25/arXiv24GoOracle.pdf"
+- source: "fase19/fase19.pdf"
+  sha256: b0088332bce4ca88e36cb551f83cc341bea099a368e5464dc7db08348f7702a0
+- source: "fse23/fse23.pdf"
+  sha256: 78b4a75c35798d667d1ed1509e169942b1197cebd89fc1786c25da6f2c2e49a4
+- source: "fse24/fse24.pdf"
+  sha256: 415387af9759b3a33c07e16f779e62e9d98cda209cc3e7947d7386dc1476b3c9
+- source: "fse25industry/fse25industry.pdf"
+  sha256: cdcaed16bcbabc725288cd37552c9a0401783490c5f09d98499e8aea1b0e328b
+  aliases:
+    - "arxiv24aegis/arXiv24AEGIS.pdf"
+    - "fse25industry/arXiv24AEGIS.pdf"
+- source: "gpgpu20/gpgpu20.pdf"
+  sha256: d02838091057dfaff9d40d14e9443362a48ab26efe48d37f4ff4085caf4d00e5
+- source: "icse24seip/icse24seip.pdf"
+  sha256: 1fcef2c8faeb1c0cf6cf7e7aa9bfae7f61c9382eea5fcbe42f2474de412d8062
+- source: "icse25seip/icse25seip.pdf"
+  sha256: 7d8ecc6b5a896049c4b41182cd69a513a5e6d8a3471d56fcda8b59e2c19d7c81
+  aliases:
+    - "icse25seip/ICSE2025_SEIP_DialogAgent.pdf"
+- source: "icse26b/icse26b.pdf"
+  sha256: 1696dcab3e62ef3527cc94d77a507b091ef9d42091a27a11450b98693c51586d
+  aliases:
+    - "arxiv25tooltrain/arXiv25ToolTrain.pdf"
+- source: "icsme21/icsme21.pdf"
+  sha256: 1467201a1e074bb0a9112e9884f916c4964f45e60adf9a249f4a047a0d98b7e7
+- source: "icsme22a/icsme22a.pdf"
+  sha256: 726aa8e4849a88d77ef3b27222962a9b0d346775a2b0d776110e6293d3a118c8
+- source: "icsme22b/icsme22b.pdf"
+  sha256: 96e7c1fe4e8650c662fc61ae421c6e032ff17379c69028ae3ae727ec14f56e78
+- source: "issta19ds/issta19ds.pdf"
+  sha256: a7005da1a06003bc8aaf15e03e5759d131df800f1d1ea4122dd9ed72d0c9f3e8
+- source: "sigir25short/sigir25short.pdf"
+  sha256: 325e92f3843429c10fb4e0a1be14198243372eec21c01312ff550e488b896cc3
+  aliases:
+    - "sigir25short/WWW25_Resource (1).pdf"
+    - "sigir25short/sigir2025short.pdf"
+- source: "tse23/tse23.pdf"
+  sha256: b4f810e390290c507eabb0b54af466bfb3b70dcea04142bebbfe5a3cfa54bafc
+  aliases:
+    - "tse22/tse22.pdf"

@@ -1,0 +1,208 @@
+service_table:
+  - role_en: "Steering Committee Member"
+    role_zh: "指导委员会成员"
+    items:
+      - name: "AIware"
+        url: "https://conf.researchr.org/series/aiware"
+
+  - role_en: "Organising Committee Member"
+    role_zh: "组织委员会成员"
+    groups:
+      - subrole: "Organiser"
+        subrole_zh: "组织者"
+        items:
+          - name: "AgenticSE@CAIS 2026"
+            url: "https://agenticse-cais.github.io/"
+          - name: "AI IDE@FSE 2025"
+            url: "https://conf.researchr.org/home/fse-2025/ai-ide-2025"
+          - name: "APR@ICSE 2025"
+            url: "https://program-repair.org/workshop-2025/"
+          - name: "APR@ASE 2026"
+            url: "https://conf.researchr.org/home/ase-2026/apr-2026"
+      - subrole: "General Chair"
+        subrole_zh: "大会主席"
+        items:
+          - name: "AIware 2027"
+            url: "https://conf.researchr.org/home/aiware-2027"
+      - subrole: "Program Co-chair"
+        subrole_zh: "程序委员会联合主席"
+        items:
+          - name: "AIware 2026"
+            url: "https://2026.aiwareconf.org/track/aiware-2026-papers"
+          - name: "LLM4Code 2027"
+            url: "https://llm4code.github.io/"
+      - subrole: "Industry Track Co-chair"
+        subrole_zh: "工业论坛联合主席"
+        items:
+          - name: "FORGE 2026"
+            url: "https://conf.researchr.org/track/forge-2026/forge-2026-industry-papers"
+      - subrole: "Industry Mentoring Chair"
+        subrole_zh: "工业界导师主席"
+        items:
+          - name: "FSE 2027"
+            url: "https://conf.researchr.org/home/fse-2027"
+      - subrole: "Tutorial Track Co-chair"
+        subrole_zh: "教程论坛联合主席"
+        items:
+          - name: "EASE 2027"
+            url: "https://conf.researchr.org/home/ease-2027"
+
+
+  - role_en: "PC Member (Research/Technical Track)"
+    role_zh: "程序委员会委员（研究/技术方向）"
+    items:
+      - name: "ICSE"
+        url: "https://conf.researchr.org/series/icse"
+        years:
+          - year: 2027
+            url: "https://conf.researchr.org/track/icse-2027/icse-2027-research-track"
+      - name: "ISSTA"
+        url: "https://conf.researchr.org/series/issta"
+        years:
+          - year: 2026
+            url: "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers"
+      - name: "LLM4Code"
+        url: "https://llm4code.github.io/"
+        years:
+          - year: 2025
+            url: "https://llm4code.github.io/2025/"
+          - year: 2026
+            url: "https://llm4code.github.io/2026/"
+      - name: "FSE"
+        url: "https://conf.researchr.org/series/fse"
+        years:
+          - year: 2025
+            url: "https://conf.researchr.org/track/fse-2025/fse-2025-research-papers"
+          - year: 2026
+            url: "https://conf.researchr.org/track/fse-2026/fse-2026-research-papers"
+          - year: 2027
+            url: "https://conf.researchr.org/track/fse-2027/fse-2027-papers"
+      - name: "AgenticSE"
+        url: "https://agenticse.github.io/"
+        years:
+          - year: 2025
+            url: "https://agenticse.github.io/"
+      - name: "ASE"
+        url: "https://conf.researchr.org/series/ase"
+        years:
+          - year: 2025
+            url: "https://conf.researchr.org/track/ase-2025/ase-2025-papers"
+          - year: 2026
+            url: "https://conf.researchr.org/track/ase-2026/ase-2026-research-track"
+      - name: "A-Mobile"
+        url: "https://a-mobile.github.io/"
+        years:
+          - year: 2022
+            url: "https://a-mobile.github.io/amobile2022.html"
+          - year: 2023
+            url: "https://a-mobile.github.io/amobile2023.html"
+          - year: 2024
+            url: "https://a-mobile.github.io/amobile2024.html"
+      - name: "PRDC"
+        url: "https://dblp.org/db/conf/prdc/index.html"
+        years:
+          - year: 2022
+            url: "https://doi.org/10.1109/PRDC55274.2022"
+      - name: "AAAI"
+        url: "https://aaai.org/conference/aaai/aaai-27/"
+        years:
+          - year: 2027
+            url: "https://aaai.org/conference/aaai/aaai-27/"
+      - name: "ACM AI Leadership Summit"
+        url: "https://aisummit26.acm.org/"
+        years:
+          - year: 2026
+            url: "https://aisummit26.acm.org/authors/"
+
+  - role_en: "PC Member (Industry Track)"
+    role_zh: "程序委员会委员（工业界方向）"
+    items:
+      - name: "ICSME"
+        url: "https://conf.researchr.org/series/icsme"
+        years:
+          - year: 2026
+            url: "https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track"
+      - name: "SANER"
+        url: "https://conf.researchr.org/series/saner"
+        years:
+          - year: 2025
+            url: "https://conf.researchr.org/track/saner-2025/saner-2025-industrial-track"
+          - year: 2026
+            url: "https://conf.researchr.org/track/saner-2026/saner-2026-industrial-track"
+      - name: "ASE"
+        url: "https://conf.researchr.org/series/ase"
+        years:
+          - year: 2025
+            url: "https://conf.researchr.org/track/ase-2025/ase-2025-industry-showcase"
+          - year: 2026
+            url: "https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase"
+      - name: "MSR"
+        url: "https://conf.researchr.org/series/msr"
+        years:
+          - year: 2024
+            url: "https://conf.researchr.org/track/msr-2024/msr-2024-industry-track"
+          - year: 2025
+            url: "https://2025.msrconf.org/track/msr-2025-industry-track"
+      - name: "ISSRE"
+        url: "https://issre.github.io/"
+        years:
+          - year: 2024
+            url: "https://issre.github.io/2024/calls_cfp-industry.html"
+          - year: 2026
+            url: "https://cyprusconferences.org/issre2026/industry-track/"
+      - name: "APSEC"
+        url: "https://www.fse.cs.ritsumei.ac.jp/apsec/"
+        years:
+          - year: 2024
+            url: "https://conf.researchr.org/track/apsec-2024/apsec-2024-software-engineering-in-practice"
+      - name: "FSE"
+        url: "https://conf.researchr.org/series/fse"
+        years:
+          - year: 2027
+            url: "https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers"
+
+  - role_en: "PC Member (Artifact Evaluation)"
+    role_zh: "程序委员会委员（工件评估）"
+    items:
+      - name: "OSDI"
+        url: "https://www.usenix.org/conferences/byname/179"
+        years:
+          - year: 2022
+            url: "https://www.usenix.org/conference/osdi22/call-for-artifacts"
+      - name: "USENIX ATC"
+        url: "https://www.usenix.org/conferences/byname/131"
+        years:
+          - year: 2022
+            url: "https://www.usenix.org/conference/atc22/call-for-artifacts"
+      - name: "ISSTA"
+        url: "https://conf.researchr.org/series/issta"
+        years:
+          - year: 2020
+            url: "https://conf.researchr.org/track/issta-2020/issta-2020-artifact-evaluation"
+          - year: 2021
+            url: "https://conf.researchr.org/track/issta-2021/issta-2021-artifact-evaluation"
+          - year: 2022
+            url: "https://conf.researchr.org/track/issta-2022/issta-2022-artifact-evaluation"
+
+  - role_en: "Invited Panelist"
+    role_zh: "受邀圆桌嘉宾"
+    items:
+      - name: "FSE Industry Mentoring Symposium"
+        url: "https://conf.researchr.org/track/fse-2026/fse-2026-industry-mentoring-symposium"
+        years:
+          - year: 2026
+            url: "https://conf.researchr.org/track/fse-2026/fse-2026-industry-mentoring-symposium"
+
+  - role_en: "Journal Reviewer"
+    role_zh: "期刊审稿人"
+    items:
+      - name: "TOSEM"
+        url: "https://dl.acm.org/journal/tosem"
+      - name: "TSE"
+        url: "https://www.computer.org/csdl/journal/ts"
+      - name: "STVR"
+        url: "https://onlinelibrary.wiley.com/journal/10991689"
+      - name: "IEEE Software"
+        url: "https://www.computer.org/csdl/magazine/so/"
+      - name: "Communications of the ACM (CACM)"
+        url: "https://cacm.acm.org/"

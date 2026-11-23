@@ -1,0 +1,239 @@
+excluded_publications:
+  - zhang2026when
+  - peng2017fenics
+  - peng2021automated
+
+software_testing:
+  summary_en: Testing mobile interfaces, GPU kernels, smart contracts, and concurrent systems.
+  summary_zh: 面向移动界面、GPU 内核、智能合约及并发系统的软件测试。
+  intro_en: >-
+    During my master’s research in parallel computing, I often ran into bugs such as data races that produced wrong results or slowed programs down.
+    At our first meeting, [Ajitha Rajan](http://homepages.inf.ed.ac.uk/arajan) encouraged me to study how to test these programs. I’m grateful for the full PhD scholarship she offered me.
+    I began with GPU kernels and later worked on smart contracts and mobile GUIs.
+    In my early years at ByteDance, my team and I developed [Fastbot](https://github.com/bytedance/Fastbot_Android) into a GUI testing tool used across products including TikTok and Douyin. Its open-source release also drew interest from developers.
+    During those years, I founded ByteDance’s first [Software Engineering Lab](https://se-research.bytedance.com).
+  intro_zh: >-
+    硕士期间，我研究并行计算，常要追查数据竞争等缺陷引起的计算错误和性能下降。第一次见面时，[Ajitha Rajan 教授](http://homepages.inf.ed.ac.uk/arajan)启发我从测试的角度研究这些问题。我很感谢她为我提供全额博士奖学金，让我能专心做这项研究。我从 GPU 内核测试起步，后来把研究拓展到智能合约和移动端 GUI。在字节跳动的头几年，我和团队把 [Fastbot](https://github.com/bytedance/Fastbot_Android) 做成了抖音、TikTok 等产品广泛使用的 GUI 测试工具，开源版本也受到开发者社区的关注。其间，我组建了字节跳动第一个[软件工程实验室](https://se-research.bytedance.com)。
+  domains:
+    - id: gpu-kernels
+      name_en: GPU Kernels
+      name_zh: GPU 内核
+      description_en: I define coverage and mutation criteria for measuring GPU-kernel test effectiveness [[peng2019cltestcheck]], investigate the distinctive correctness challenges of GPU programs [[peng2019correctness]], and generate OpenCL tests by combining fuzzing with constraint solving [[peng2020automated]].
+      description_zh: 我为 GPU 内核定义覆盖率和变异准则以衡量测试有效性 [[peng2019cltestcheck]]，研究 GPU 程序特有的正确性挑战 [[peng2019correctness]]，并结合模糊测试与约束求解自动生成 OpenCL 测试 [[peng2020automated]]。
+      publications:
+        - peng2020automated
+        - peng2019correctness
+        - peng2019cltestcheck
+
+    - id: smart-contracts
+      name_en: Smart Contracts
+      name_zh: 智能合约
+      description_en: I build reusable Solidity instrumentation infrastructure [[peng2019sif]] and combine static and dynamic analyses to detect smart-contract vulnerabilities [[akca2019solanalyser]]. I then empirically compare competing testing techniques to understand their relative strengths and limitations [[akca2021testing]].
+      description_zh: 我构建可复用的 Solidity 插桩基础设施 [[peng2019sif]]，并结合静态与动态分析检测智能合约漏洞 [[akca2019solanalyser]]。随后，我通过实证研究比较不同测试技术的优势与局限 [[akca2021testing]]。
+      publications:
+        - akca2021testing
+        - akca2019solanalyser
+        - peng2019sif
+
+    - id: mobile-gui
+      name_en: Mobile GUI
+      name_zh: 移动端 GUI
+      description_en: I develop change-aware Android GUI testing guided by code changes [[peng2021cat]] and deep reinforcement learning [[peng2024hawkeye]]. I also study human-like interaction for large commercial apps [[peng2022mubot]], reusable model-based exploration whose open-source implementation has earned **more than 1k GitHub stars** [[lv2022fastbot2]], and defects triggered by system settings [[sun2023characterizing]]. For visual quality, I use computer vision to detect game-text glitches [[liang2023ag3]] and graph neural networks to compare mobile layouts [[tao2024neat]].
+      description_zh: 我研究由代码变更驱动的 Android GUI 测试 [[peng2021cat]]，并进一步利用深度强化学习提升变更感知能力 [[peng2024hawkeye]]。我也关注大型商业应用中的类人交互 [[peng2022mubot]]、开源实现已获得 **超过 1,000 个 GitHub Stars** 的可复用模型驱动探索 [[lv2022fastbot2]]，以及由系统设置触发的缺陷 [[sun2023characterizing]]。在视觉质量方面，我使用计算机视觉检测游戏文本故障 [[liang2023ag3]]，并利用图神经网络比较移动应用布局 [[tao2024neat]]。
+      publications:
+        - peng2024hawkeye
+        - tao2024neat
+        - liang2023ag3
+        - sun2023characterizing
+        - lv2022fastbot2
+        - peng2022mubot
+        - peng2021cat
+
+    - id: concurrent-programs
+      name_en: Concurrent Programs
+      name_zh: 并发程序
+      description_en: I expose Go concurrency defects through directional, synchronization-aware interleaving exploration [[jiang2023effective]] and automate test oracles for determining whether concurrency-bug executions are correct [[tsimpourlas2025go]].
+      description_zh: 我通过具有方向性且感知同步原语的交错探索发现 Go 并发缺陷 [[jiang2023effective]]，并自动生成测试预言以判断并发缺陷执行是否正确 [[tsimpourlas2025go]]。
+      publications:
+        - tsimpourlas2025go
+        - jiang2023effective
+
+    - id: developer-testing
+      name_en: Developer & Service Testing
+      name_zh: 开发者与服务测试
+      description_en: I bring automated testing into everyday development through practical unit-test generation for Go [[wang2023nxtunit]] and industrial infrastructure that integrates server-side test generation, execution, and fault localization [[peng2022automated]].
+      description_zh: 我通过面向 Go 的实用单元测试生成技术将自动化测试融入日常开发 [[wang2023nxtunit]]，并构建集服务端测试生成、执行和故障定位于一体的工业基础设施 [[peng2022automated]]。
+      publications:
+        - wang2023nxtunit
+        - peng2022automated
+
+llm_for_se:
+  summary_en: Building and evaluating language models and agents for real-world development tasks.
+  summary_zh: 面向真实软件开发任务，构建并评测大语言模型与智能体。
+  intro_en: >-
+    While building developer tools at ByteDance, we wondered how far we could shift testing left. Could automation help developers while they were still writing code?
+    In 2022 we began exploring that idea with Codeverse, which grew into TRAE IDE and has served more than a million developers worldwide.
+    I initially led the training and deployment of code question-answering models and built evaluations for question answering and code completion. I later helped shape TRAE’s research programme as a whole.
+    Our lab also became known in the software engineering community for its work on coding agents and their evaluation.
+  intro_zh: >-
+    在字节跳动做开发者工具时，我们开始思考，能否把自动化测试再往前移一步，让开发者在写代码时就得到帮助？2022 年，我们带着这个问题开始探索 Codeverse。它后来发展为 TRAE IDE，已服务全球超过一百万名开发者。我最初负责代码问答模型的训练与部署，以及代码问答和补全的评测，后来逐步完善了 TRAE 的整体科研体系。在这段时间里，我们的实验室也因代码智能体及其评测研究逐渐为软件工程同行所熟知。
+  approaches:
+    - id: evaluation
+      name_en: Evaluation & Empirical Study
+      name_zh: 评测与实证研究
+    - id: application
+      name_en: Application
+      name_zh: 应用
+    - id: model-training
+      name_en: Model Training
+      name_zh: 模型训练
+
+  tasks:
+    - id: code-completion
+      name_en: Code Completion
+      name_zh: 代码补全
+    - id: question-answering
+      name_en: Question Answering
+      name_zh: 问答
+    - id: agents
+      name_en: Agents
+      name_zh: 智能体
+
+  narratives:
+    evaluation:
+      code-completion:
+        text_en: I evaluate code-completion prompts through simulated developer behaviour [[peng2024reposim]] and build repository-level benchmarks from real development contexts [[wu2025repomastereval]]. I study security vulnerabilities in generated code [[li2025safegenbench]], agent-based evaluation of complex code generation [[wang2025agent]], and end-to-end CLI software generation [[hu2026evaluating]]. I also synthesize broader evidence across code foundation models and applications [[yang2025code]].
+        text_zh: 我通过模拟开发者行为评测代码补全提示策略 [[peng2024reposim]]，并从真实开发场景构建仓库级基准 [[wu2025repomastereval]]。我研究生成代码中的安全漏洞 [[li2025safegenbench]]、复杂代码生成的智能体评测方法 [[wang2025agent]]，以及端到端 CLI 软件生成 [[hu2026evaluating]]，并综合分析代码基础模型及其应用的整体研究证据 [[yang2025code]]。
+      question-answering:
+        text_en: I evaluate repository understanding with multilingual question-answering benchmarks [[hu2024coderepoqa]] and questions that require repository-wide reasoning [[chen2025coreqa]]. I extend this evaluation to fine-grained issue-solving capabilities [[hu2024real]], context-rich code review [[hu2025benchmarking]], and documentation-driven downstream tasks [[wang2026evaluating]], while situating these results within the broader code-intelligence landscape [[yang2025code]].
+        text_zh: 我使用多语言问答基准 [[hu2024coderepoqa]] 和需要全仓库推理的问题 [[chen2025coreqa]] 评测代码仓库理解能力。我进一步研究细粒度问题解决能力 [[hu2024real]]、富上下文代码审查 [[hu2025benchmarking]] 和文档驱动的下游任务 [[wang2026evaluating]]，并将这些结果置于更广泛的代码智能研究版图中 [[yang2025code]]。
+      agents:
+        text_en: I benchmark fine-grained issue solving [[hu2024real]] and systematically assess how far automated bug-fixing agents have progressed [[meng2026empirical]]. I study prompting across the full development lifecycle in work selected for an **oral presentation** [[li2025prompting]], efficient turn-control strategies [[gao2026more]], agent-generated tests [[chen2026rethinking]], and end-to-end software generation [[hu2026evaluating]]. For long-horizon evaluation, I propose comparing full-task success with matched short-stage performance through the horizon residual [[peng2026residual]]. I also evaluate agents on real terminal workflows [[chu2026terminalworld]] and study LLM-guided testing of terminal user interfaces against strong random baselines [[peng2026tui]]. With TUINaut, I compare the effort humans and agents spend interpreting and operating these interfaces [[hu2026beyond]]. Beyond these settings, I investigate repository setup and learning from failure [[zhou2026setupx]] and practitioners’ real-world agent-building processes [[lyu2026practitioners]], connecting these findings to the broader evolution of code agents [[yang2025code]].
+        text_zh: 我构建细粒度问题解决基准 [[hu2024real]]，并系统评估自动缺陷修复智能体的发展水平 [[meng2026empirical]]。我研究覆盖完整开发生命周期的提示方法，该工作获选为 **口头报告** [[li2025prompting]]，并研究高效的轮次控制策略 [[gao2026more]]、智能体生成的测试 [[chen2026rethinking]] 和端到端软件生成 [[hu2026evaluating]]。针对长程评测，我提出通过“长程残差”比较完整任务成功率与匹配的短阶段表现 [[peng2026residual]]。我还在真实终端工作流中评测智能体 [[chu2026terminalworld]]，并将 LLM 引导的终端用户界面测试与强随机基线进行比较 [[peng2026tui]]。借助 TUINaut，我比较了人和智能体理解、操作这些界面所需的交互成本 [[hu2026beyond]]。除此之外，我研究代码仓库搭建与失败学习 [[zhou2026setupx]] 以及从业者真实的智能体构建过程 [[lyu2026practitioners]]，并将这些发现与代码智能体的整体演进联系起来 [[yang2025code]]。
+    application:
+      code-completion:
+        text_en: I improve code completion by selecting repository-level context and incorporating developers’ editing history [[guan2024contextmodule]].
+        text_zh: 我通过选择仓库级上下文并利用开发者编辑历史来改进代码补全 [[guan2024contextmodule]]。
+      agents:
+        text_en: I build end-to-end bug-fixing agents [[liu2024marscode]] and agents that reproduce bugs from issue descriptions [[wang2025aegis]]. Trae Agent, whose open-source implementation has earned **more than 10k GitHub stars**, improves issue resolution through test-time scaling [[gao2025trae]] and ensemble reasoning [[tian2026agent]]. Repo2Run, selected as a **NeurIPS Spotlight**, supports agents with executable repository environments [[hu2025reporun]]. GraphLocator, recipient of an **ACM SIGSOFT Distinguished Paper Award**, improves causal issue localization [[liu2026graphlocator]], while trajectory reduction lowers agent inference cost [[xiao2026improving]]. For long-horizon agents, Ledger turns interaction history into explicit execution state to prevent stale and redundant actions [[wang2026turning]]. DBCooker specializes coding-agent workflows for database-kernel function synthesis through dependency inspection, interactive planning, and progressive debugging [[zhou2026dbcooker]].
+        text_zh: 我构建端到端缺陷修复智能体 [[liu2024marscode]]，以及根据问题描述自动复现缺陷的智能体 [[wang2025aegis]]。开源实现已获得 **超过 10,000 个 GitHub Stars** 的 Trae Agent 通过测试时扩展 [[gao2025trae]] 和集成推理 [[tian2026agent]] 改进问题解决。获选为 **NeurIPS Spotlight** 的 Repo2Run 为智能体自动搭建可执行的代码仓库环境 [[hu2025reporun]]。获得 **ACM SIGSOFT Distinguished Paper Award** 的 GraphLocator 提升因果问题定位能力 [[liu2026graphlocator]]，而轨迹压缩则降低智能体推理成本 [[xiao2026improving]]。对于长程智能体，Ledger 将交互历史转化为显式执行状态，以避免基于过时信息或重复执行操作 [[wang2026turning]]。DBCooker 通过依赖检查、交互式规划和渐进式调试，为数据库内核函数合成提供专用的编码智能体工作流 [[zhou2026dbcooker]]。
+    model-training:
+      code-completion:
+        text_en: I train instruction-aware code models that align fill-in-the-middle completion with developers’ natural-language intent [[sun2025bridging]].
+        text_zh: 我训练指令感知的代码模型，使填空式代码补全与开发者的自然语言意图对齐 [[sun2025bridging]]。
+      question-answering:
+        text_en: I generate privacy-preserving, developer-like interaction data for training repository-level code question-answering systems [[liang2025dialogagent]].
+        text_zh: 我生成保护隐私且接近真实开发者交互的数据，用于训练仓库级代码问答系统 [[liang2025dialogagent]]。
+      agents:
+        text_en: I train software agents with tool-interactive repository search [[ma2026tool]], subtask-oriented supervised and reinforcement learning [[ma2025sorft]], and learned patch supervision [[xu2025scalable]].
+        text_zh: 我通过工具交互式代码仓库搜索 [[ma2026tool]]、面向子任务的监督学习与强化学习 [[ma2025sorft]]，以及学习式补丁监督 [[xu2025scalable]] 来训练软件智能体。
+
+  publications:
+    wu2025repomastereval:
+      approach: evaluation
+      tasks: [code-completion]
+    peng2024reposim:
+      approach: evaluation
+      tasks: [code-completion]
+    liu2024marscode:
+      approach: application
+      tasks: [agents]
+    meng2026empirical:
+      approach: evaluation
+      tasks: [agents]
+    ma2026tool:
+      approach: model-training
+      tasks: [agents]
+    gao2026more:
+      approach: evaluation
+      tasks: [agents]
+    tian2026agent:
+      approach: application
+      tasks: [agents]
+    hu2024real:
+      approach: evaluation
+      tasks: [question-answering, agents]
+    guan2024contextmodule:
+      approach: application
+      tasks: [code-completion]
+    liang2025dialogagent:
+      approach: model-training
+      tasks: [question-answering]
+    hu2024coderepoqa:
+      approach: evaluation
+      tasks: [question-answering]
+    chen2025coreqa:
+      approach: evaluation
+      tasks: [question-answering]
+    li2025prompting:
+      approach: evaluation
+      tasks: [agents]
+    hu2025reporun:
+      approach: application
+      tasks: [agents]
+    ma2025sorft:
+      approach: model-training
+      tasks: [agents]
+    li2025safegenbench:
+      approach: evaluation
+      tasks: [code-completion]
+    gao2025trae:
+      approach: application
+      tasks: [agents]
+    sun2025bridging:
+      approach: model-training
+      tasks: [code-completion]
+    wang2025aegis:
+      approach: application
+      tasks: [agents]
+    xu2025scalable:
+      approach: model-training
+      tasks: [agents]
+    hu2025benchmarking:
+      approach: evaluation
+      tasks: [question-answering]
+    liu2026graphlocator:
+      approach: application
+      tasks: [agents]
+    xiao2026improving:
+      approach: application
+      tasks: [agents]
+    yang2025code:
+      approach: evaluation
+      tasks: [code-completion, question-answering, agents]
+    wang2025agent:
+      approach: evaluation
+      tasks: [code-completion]
+    chen2026rethinking:
+      approach: evaluation
+      tasks: [agents]
+    hu2026evaluating:
+      approach: evaluation
+      tasks: [code-completion, agents]
+    wang2026evaluating:
+      approach: evaluation
+      tasks: [question-answering]
+    chu2026terminalworld:
+      approach: evaluation
+      tasks: [agents]
+    zhou2026setupx:
+      approach: evaluation
+      tasks: [agents]
+    lyu2026practitioners:
+      approach: evaluation
+      tasks: [agents]
+    peng2026residual:
+      approach: evaluation
+      tasks: [agents]
+    hu2026beyond:
+      approach: evaluation
+      tasks: [agents]
+    peng2026tui:
+      approach: evaluation
+      tasks: [agents]
+    wang2026turning:
+      approach: application
+      tasks: [agents]
+    zhou2026dbcooker:
+      approach: application
+      tasks: [agents]

@@ -1,0 +1,491 @@
+- date: "2026-09-25"
+  title_en: "[TerminalWorld](paper:chu2026terminalworld) was accepted for a poster presentation at the [NeurIPS 2026 Evaluations & Datasets Track](https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets)"
+  title_zh: "[TerminalWorld](paper:chu2026terminalworld) 获 [NeurIPS 2026 评测与数据集赛道](https://neurips.cc/Conferences/2026/CallForEvaluationsDatasets)录用，将以海报形式展示"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-09-06"
+  title_en: "Two papers accepted to [Findings of EMNLP 2026](https://2026.emnlp.org/program/find_papers/)"
+  title_zh: "两篇论文被 [EMNLP 2026 Findings](https://2026.emnlp.org/program/find_papers/) 录用"
+  content_en: |
+    Two papers have been accepted to [Findings of EMNLP 2026](https://2026.emnlp.org/program/find_papers/):
+
+    * *[Extending Fill-In-the-Middle with Instructions for Steerable Code Completion](publication/arxiv25bridging/arxiv25bridging.pdf)*
+    * *[Scalable Supervision for Software Agents via Patch Reasoning](publication/arxiv25scalable/arxiv25scalable.pdf)*
+  content_zh: |
+    两篇论文被 [EMNLP 2026 Findings](https://2026.emnlp.org/program/find_papers/) 录用：
+
+    * *[Extending Fill-In-the-Middle with Instructions for Steerable Code Completion](publication/arxiv25bridging/arxiv25bridging.pdf)*
+    * *[Scalable Supervision for Software Agents via Patch Reasoning](publication/arxiv25scalable/arxiv25scalable.pdf)*
+
+- date: "2026-08-27"
+  title_en: "Invited to serve as a Program Co-chair for [LLM4Code 2027](https://llm4code.github.io/), co-located with [ICSE 2027](https://conf.researchr.org/home/icse-2027)"
+  title_zh: "受邀担任与 [ICSE 2027](https://conf.researchr.org/home/icse-2027) 联合举办的 [LLM4Code 2027](https://llm4code.github.io/) 程序联合主席"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-08-12"
+  title_en: "Invited to join the program committee of the [FSE 2027 Industry Track](https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers)"
+  title_zh: "受邀加入 [FSE 2027 Industry Track](https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers) 程序委员会"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-07-24"
+  title_en: "Invited to join the program committee of the [ISSRE 2026 Industry Track](https://cyprusconferences.org/issre2026/industry-track/)"
+  title_zh: "受邀担任 [ISSRE 2026 Industry Track](https://cyprusconferences.org/issre2026/industry-track/) 审稿人"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-07-18"
+  title_en: "I will serve as General Chair for [AIware 2027](https://conf.researchr.org/home/aiware-2027), which will co-locate with [FSE 2027](https://conf.researchr.org/home/fse-2027) in Shenzhen"
+  title_zh: "我将担任 [AIware 2027](https://conf.researchr.org/home/aiware-2027) 大会主席，该会议将与 [FSE 2027](https://conf.researchr.org/home/fse-2027) 在深圳联合举办"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-07-07"
+  title_en: "Invited to serve as a panelist at the [FSE 2026 Industry Mentoring Symposium](https://conf.researchr.org/track/fse-2026/fse-2026-industry-mentoring-symposium)"
+  title_zh: "受邀担任 [FSE 2026 Industry Mentoring Symposium](https://conf.researchr.org/track/fse-2026/fse-2026-industry-mentoring-symposium) 圆桌嘉宾"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-07-05"
+  title_en: "Paper *[GraphLocator](paper:liu2026graphlocator)* received **ACM SIGSOFT Distinguished Paper Award** at [FSE 2026](https://conf.researchr.org/home/fse-2026)"
+  title_zh: "论文 *[GraphLocator](paper:liu2026graphlocator)* 荣获 [FSE 2026](https://conf.researchr.org/home/fse-2026) **ACM SIGSOFT 杰出论文奖**"
+  content_en: |
+    Our paper *[GraphLocator: Graph-guided Causal Reasoning for Issue Localization](/publication/fse26a/fse26a.pdf)* received the ACM SIGSOFT Distinguished Paper Award at [FSE 2026](https://conf.researchr.org/home/fse-2026). Congratulations to Wei!
+  content_zh: |
+    我们的论文 *[GraphLocator: Graph-guided Causal Reasoning for Issue Localization](/publication/fse26a/fse26a.pdf)* 荣获 [FSE 2026](https://conf.researchr.org/home/fse-2026) ACM SIGSOFT 杰出论文奖。祝贺刘伟！
+
+- date: "2026-06-27"
+  title_en: "Invited to join the program committee of the [ACM AI Leadership Summit 2026 Papers Track](https://aisummit26.acm.org/authors/)"
+  title_zh: "受邀加入 [ACM AI Leadership Summit 2026 Papers Track](https://aisummit26.acm.org/authors/) 程序委员会"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-05-26"
+  title_en: "Invited to serve as the Industry Mentoring Chair for [FSE 2027](https://conf.researchr.org/home/fse-2027)"
+  title_zh: "受邀担任 [FSE 2027](https://conf.researchr.org/home/fse-2027) Industry Mentoring Chair"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-05-19"
+  title_en: "Invited to serve as the Tutorial Track Co-chair for [EASE 2027](https://conf.researchr.org/home/ease-2027)"
+  title_zh: "受邀担任 [EASE 2027](https://conf.researchr.org/home/ease-2027) Tutorial Track 联合主席"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-05-02"
+  title_en: "Invited to join the program committee of [FSE 2027](https://conf.researchr.org/home/fse-2027). Please consider [submitting to us](https://conf.researchr.org/track/fse-2027/fse-2027-papers)"
+  title_zh: "受邀加入 [FSE 2027](https://conf.researchr.org/home/fse-2027) 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/fse-2027/fse-2027-papers)"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-03-07"
+  title_en: "Invited to join the organising committee of the [Agentic Software Engineering Workshop at CAIS 2026](https://agenticse-cais.github.io/)"
+  title_zh: "受邀加入 [CAIS 2026 Agentic Software Engineering 研讨会组织委员会](https://agenticse-cais.github.io/)"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-02-25"
+  title_en: "Invited to join the program committee of [ICSE 2027](https://conf.researchr.org/home/icse-2027). Please consider [submitting to us](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)!"
+  title_zh: "受邀加入 [ICSE 2027](https://conf.researchr.org/home/icse-2027) 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)！"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-01-29"
+  title_en: "Invited to join the program committee of the Industry Showcase Track of [ASE 2026](https://conf.researchr.org/home/ase-2026). Please consider [submitting to us](https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase)"
+  title_zh: "受邀加入 [ASE 2026](https://conf.researchr.org/home/ase-2026) Industry Showcase Track 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase)"
+  content_en: ""
+  content_zh: ""
+
+- date: "2026-01-05"
+  title_en: "Invited to join the program committee of [ICST 2026](https://conf.researchr.org/home/icst-2026). Please consider [submitting to us](https://conf.researchr.org/track/icst-2026/icst-2026-research)"
+  title_zh: "受邀加入 [ICST 2026](https://conf.researchr.org/home/icst-2026) 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/icst-2026/icst-2026-research)"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-12-22"
+  title_en: "Two papers accepted by [FSE 2026](https://conf.researchr.org/home/fse-2026) (direct acceptance rate: 9.5%)"
+  title_zh: "两篇论文被[FSE 2026](https://conf.researchr.org/home/fse-2026)录用（直接录用率：9.5%）"
+  content_en: |
+    Two papers are accepted by [FSE 2026](https://conf.researchr.org/home/fse-2026): 
+
+    * *[Reducing Cost of LLM Agents with Trajectory Reduction](/publication/fse26b/fse26b.pdf)*
+    * *[GraphLocator: Graph-guided Causal Reasoning for Issue Localization](/publication/fse26a/fse26a.pdf)*
+    
+    Congratulations to Wei and Yuan-an!
+  content_zh: |
+    两篇论文被[FSE 2026](https://conf.researchr.org/home/fse-2026)录用：
+
+    * *[Reducing Cost of LLM Agents with Trajectory Reduction](/publication/fse26b/fse26b.pdf)*
+    * *[GraphLocator: Graph-guided Causal Reasoning for Issue Localization](/publication/fse26a/fse26a.pdf)*
+
+    祝贺刘伟和元安！
+
+- date: "2025-12-18"
+  title_en: "Invited to join the program committee of [ASE 2026](https://conf.researchr.org/home/ase-2026). Please consider [submitting to us](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)!"
+  title_zh: "受邀加入[ASE 2026](https://conf.researchr.org/home/ase-2026)程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)！"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-12-17"
+  title_en: "One more paper accepted by [ICSE 2026](https://conf.researchr.org/home/icse-2026) after major revision"
+  title_zh: "又一篇论文经大修后被[ICSE 2026](https://conf.researchr.org/home/icse-2026)录用"
+  content_en: |
+    One more paper, *[Agent-Based Ensemble Reasoning for Repository-Level Issue Resolution](/publication/icse26d/icse26d.pdf)*, got accepted by [ICSE 2026](https://conf.researchr.org/home/icse-2026) after a major revision. Congratulations to Zhao!
+  content_zh: |
+    又一篇论文 *[Agent-Based Ensemble Reasoning for Repository-Level Issue Resolution](/publication/icse26d/icse26d.pdf)* 经大修后被[ICSE 2026](https://conf.researchr.org/home/icse-2026)录用。祝贺田朝！
+
+- date: "2025-11-19"
+  title_en: "Invited to join the program committee of the Industry Track of [ICSME 2026](https://conf.researchr.org/home/icsme-2026). Please consider [submitting to us](https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track)"
+  title_zh: "受邀加入 [ICSME 2026](https://conf.researchr.org/home/icsme-2026) Industry Track 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track)"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-11-12"
+  title_en: "Invited to serve as the program co-chair for [AIware 2026](https://conf.researchr.org/track/aiware-2026/aiware-2026-papers). Please consider submitting to us."
+  title_zh: "受邀担任[AIware 2026](https://conf.researchr.org/track/aiware-2026/aiware-2026-papers)程序联合主席，请考虑向我们投稿。"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-11-05"
+  title_en: "Invited to join the program committee of [ISSTA 2026](https://conf.researchr.org/home/issta-2026)"
+  title_zh: "受邀加入[ISSTA 2026](https://conf.researchr.org/home/issta-2026)程序委员会"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-10-16"
+  title_en: "Three papers accepted by [ICSE 2026](https://conf.researchr.org/home/icse-2026)"
+  title_zh: "三篇论文被[ICSE 2026](https://conf.researchr.org/home/icse-2026)录用"
+  content_en: |
+    Three papers are accepted by [ICSE 2026](https://conf.researchr.org/home/icse-2026):
+    - [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](https://arxiv.org/abs/2510.16786)
+    - [Tool-integrated Reinforcement Learning for Repo Deep Search](https://arxiv.org/abs/2508.03012)
+    - [An Empirical Study on LLM-based Agents for Automated Bug Fixing](https://arxiv.org/abs/2411.10213)
+  content_zh: |
+    三篇论文被[ICSE 2026](https://conf.researchr.org/home/icse-2026)录用：
+    - [More with Less: An Empirical Study of Turn-Control Strategies for Efficient Coding Agents](https://arxiv.org/abs/2510.16786)
+    - [Tool-integrated Reinforcement Learning for Repo Deep Search](https://arxiv.org/abs/2508.03012)
+    - [An Empirical Study on LLM-based Agents for Automated Bug Fixing](https://arxiv.org/abs/2411.10213)
+
+- date: "2025-09-25"
+  title_en: "Paper *[Repo2Run](paper:hu2025reporun)* accepted by [NeurIPS 2025](https://neurips.cc/Conferences/2025) as a **Spotlight Paper**"
+  title_zh: "论文 *[Repo2Run](paper:hu2025reporun)* 被[NeurIPS 2025](https://neurips.cc/Conferences/2025)录用为**Spotlight论文**"
+  content_en: |
+    Our paper *[Repo2Run: Automated Building Executable Environment for Code Repository at Scale](paper:hu2025reporun)* is accepted by [NeurIPS 2025](https://neurips.cc/Conferences/2025) as a Spotlight Paper [[pdf]](https://arxiv.org/pdf/2502.13681). Congratulations to Ruida! The framework is available at [https://github.com/bytedance/repo2run](https://github.com/bytedance/repo2run).
+  content_zh: |
+    我们的论文 *[Repo2Run: Automated Building Executable Environment for Code Repository at Scale](paper:hu2025reporun)* 被[NeurIPS 2025](https://neurips.cc/Conferences/2025)录用为Spotlight论文 [[pdf]](https://arxiv.org/pdf/2502.13681)。祝贺Ruida！框架已开源：[https://github.com/bytedance/repo2run](https://github.com/bytedance/repo2run)。
+
+- date: "2025-09-12"
+  title_en: "Paper *[RepoMasterEval](paper:wu2025repomastereval)* accepted by [ASE 2025 Industry Track](https://conf.researchr.org/track/ase-2025/ase-2025-industry-showcase)"
+  title_zh: "论文 *[RepoMasterEval](paper:wu2025repomastereval)* 被[ASE 2025工业界方向](https://conf.researchr.org/track/ase-2025/ase-2025-industry-showcase)录用"
+  content_en: |
+    Our paper *[RepoMasterEval: Evaluating Code Completion via Real-World Repositories](publication/ase25industry/)* is accepted by the [Industry Track of ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-industry-showcase).
+  content_zh: |
+    我们的论文 *[RepoMasterEval: Evaluating Code Completion via Real-World Repositories](publication/ase25industry/)* 被[ASE 2025工业界方向](https://conf.researchr.org/track/ase-2025/ase-2025-industry-showcase)录用。
+
+- date: "2025-08-14"
+  title_en: "Paper *[CodeVisionary](paper:wang2025agent)* accepted by [ASE 2025 Research Track](https://conf.researchr.org/track/ase-2025/ase-2025-papers)"
+  title_zh: "论文 *[CodeVisionary](paper:wang2025agent)* 被[ASE 2025研究方向](https://conf.researchr.org/track/ase-2025/ase-2025-papers)录用"
+  content_en: |
+    Our paper *[CodeVisionary: An Agent-based Framework for Evaluating Large Language Models in Code Generation](publication/ase25)* is accepted by the [Research Track of ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers).
+  content_zh: |
+    我们的论文 *[CodeVisionary: An Agent-based Framework for Evaluating Large Language Models in Code Generation](publication/ase25)* 被[ASE 2025研究方向](https://conf.researchr.org/track/ase-2025/ase-2025-papers)录用。
+
+- date: "2025-08-11"
+  title_en: "Invited to serve as Co-chair for [FORGE 2026 Industry Track](https://conf.researchr.org/track/forge-2026/forge-2026-industry-papers)"
+  title_zh: "受邀担任[FORGE 2026工业界方向](https://conf.researchr.org/track/forge-2026/forge-2026-industry-papers)联合主席"
+  content_en: |
+    This year, we will feature invited talks from leading practitioners and innovators at the forefront of AI-driven software engineering. Stay tuned!
+  content_zh: |
+    今年，我们将邀请AI驱动软件工程领域的领先从业者和创新者进行特邀演讲。敬请期待！
+
+- date: "2025-08-01"
+  title_en: "Published technical report of [Trae-Agent](paper:gao2025trae), the SOTA agent on SWE-bench"
+  title_zh: "发布[Trae-Agent](paper:gao2025trae)技术报告，SWE-bench榜单SOTA智能体"
+  content_en: |
+    We are happy to publish the [technical report](publication/arXiv25TraeAgent) of [Trae-Agent](https://github.com/bytedance/trae-agent), the SOTA agent on the SWE-bench Verified Leaderboard.
+  content_zh: |
+    我们发布了[Trae-Agent](https://github.com/bytedance/trae-agent)的[技术报告](publication/arXiv25TraeAgent)，这是SWE-bench Verified榜单上的SOTA智能体。
+
+- date: "2025-07-07"
+  title_en: "Invited to give keynote talks at [AIware 2025](https://2025.aiwareconf.org/track/aiware-2025-keynotes) co-located with [ASE'25](https://conf.researchr.org/home/ase-2025) in Seoul"
+  title_zh: "受邀在与[ASE'25](https://conf.researchr.org/home/ase-2025)联合举办的[AIware 2025](https://2025.aiwareconf.org/track/aiware-2025-keynotes)做主题演讲"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-06-24"
+  title_en: "Selected as the **Distinguished Reviewer** for [FSE'25](https://conf.researchr.org/home/fse-2025)"
+  title_zh: "被评为[FSE'25](https://conf.researchr.org/home/fse-2025)**杰出审稿人**"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-06-18"
+  title_en: "Invited to join the program committee of [FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers)"
+  title_zh: "受邀加入[FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers)程序委员会"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-06-17"
+  title_en: "Paper *[Go-Oracle](paper:tsimpourlas2025go)* accepted by [ESEM 2025 Technical Track](https://conf.researchr.org/track/esem-2025/esem-2025-esem)"
+  title_zh: "论文 *[Go-Oracle](paper:tsimpourlas2025go)* 被[ESEM 2025技术方向](https://conf.researchr.org/track/esem-2025/esem-2025-esem)录用"
+  content_en: |
+    Our paper *[Go-Oracle: Automated Test Oracle for Go Concurrency Bugs](publication/esem25)* is accepted by the [Technical Track of ESEM 2025](https://conf.researchr.org/track/esem-2025/esem-2025-esem).
+  content_zh: |
+    我们的论文 *[Go-Oracle: Automated Test Oracle for Go Concurrency Bugs](publication/esem25)* 被[ESEM 2025技术方向](https://conf.researchr.org/track/esem-2025/esem-2025-esem)录用。
+
+- date: "2025-06-13"
+  title_en: "Invited to join PC of [SANER 2026 Industry Track](https://conf.researchr.org/track/saner-2026/saner-2026-industrial-track) and [AgenticSE](https://agenticse.github.io/)@[ASE 2025](https://conf.researchr.org/home/ase-2025)"
+  title_zh: "受邀加入[SANER 2026工业界方向](https://conf.researchr.org/track/saner-2026/saner-2026-industrial-track)和[AgenticSE](https://agenticse.github.io/)@[ASE 2025](https://conf.researchr.org/home/ase-2025)程序委员会"
+  content_en: ""
+  content_zh: ""
+
+- date: "2025-05-16"
+  title_en: "Paper *[SoRFT](paper:ma2025sorft)* accepted by [ACL 2025 Main Track](https://2025.aclweb.org/program/main_papers/)"
+  title_zh: "论文 *[SoRFT](paper:ma2025sorft)* 被[ACL 2025主会](https://2025.aclweb.org/program/main_papers/)录用"
+  content_en: |
+    Our paper *[SoRFT: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning](publication/acl25)* is accepted by the [Main Track of ACL 2025](https://2025.aclweb.org/program/main_papers/). Congratulations to Zexiong!
+  content_zh: |
+    我们的论文 *[SoRFT: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning](publication/acl25)* 被[ACL 2025主会](https://2025.aclweb.org/program/main_papers/)录用。祝贺Zexiong！
+
+- date: "2025-04-05"
+  title_en: "Paper accepted by [SIGIR 2025 Short Paper Track](https://sigir2025.dei.unipd.it/call-short-papers.html)"
+  title_zh: "论文被[SIGIR 2025短文方向](https://sigir2025.dei.unipd.it/call-short-papers.html)录用"
+  content_en: |
+    Our paper *[Understanding Large Language Model Performance in Software Engineering: A Large-scale Question Answering Benchmark](publication/sigir25short)* has been accepted by the [SIGIR 2025 Short Paper track](https://sigir2025.dei.unipd.it/call-short-papers.html). Congratulations to Ruida!
+  content_zh: |
+    我们的论文 *[Understanding Large Language Model Performance in Software Engineering: A Large-scale Question Answering Benchmark](publication/sigir25short)* 被[SIGIR 2025短文方向](https://sigir2025.dei.unipd.it/call-short-papers.html)录用。祝贺Ruida！
+
+- date: "2025-03-25"
+  title_en: "Paper *[AEGIS](paper:wang2025aegis)* accepted by [FSE 2025 Industry Track](https://conf.researchr.org/track/fse-2025/fse-2025-industry-papers)"
+  title_zh: "论文 *[AEGIS](paper:wang2025aegis)* 被[FSE 2025工业界方向](https://conf.researchr.org/track/fse-2025/fse-2025-industry-papers)录用"
+  content_en: |
+    Our paper *[AEGIS: An Agent-based Framework for Bug Reproduction from Issue Descriptions](publication/fse25industry)* is accepted by the [Industry Track of FSE 2025](https://conf.researchr.org/track/fse-2025/fse-2025-industry-papers). Congratulations to Xinchen!
+  content_zh: |
+    我们的论文 *[AEGIS: An Agent-based Framework for Bug Reproduction from Issue Descriptions](publication/fse25industry)* 被[FSE 2025工业界方向](https://conf.researchr.org/track/fse-2025/fse-2025-industry-papers)录用。祝贺Xinchen！
+
+- date: "2025-02-10"
+  title_en: "Invited to join the program committee of [ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers) (Research & Industry)"
+  title_zh: "受邀加入[ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers)程序委员会（研究和工业界方向）"
+  content_en: ""
+  content_zh: ""
+
+- date: "2024-12-21"
+  title_en: "Invited to join the steering committee of [AIware](https://conf.researchr.org/track/aiware-2025/aiware-2025-papers#Call-for-Papers)"
+  title_zh: "受邀加入[AIware](https://conf.researchr.org/track/aiware-2025/aiware-2025-papers#Call-for-Papers)指导委员会"
+  content_en: |
+    The next conference will be colocated with [ASE 2025](https://conf.researchr.org/home/ase-2025).
+  content_zh: |
+    下一届会议将与[ASE 2025](https://conf.researchr.org/home/ase-2025)联合举办。
+
+- date: "2024-12-16"
+  title_en: "Paper *[DialogAgent](paper:liang2025dialogagent)* accepted by [ICSE 2025 SEIP Track](https://conf.researchr.org/track/icse-2025/icse-2025-software-engineering-in-practice)"
+  title_zh: "论文 *[DialogAgent](paper:liang2025dialogagent)* 被[ICSE 2025 SEIP方向](https://conf.researchr.org/track/icse-2025/icse-2025-software-engineering-in-practice)录用"
+  content_en: |
+    Our paper *[DialogAgent: An Auto-engagement Agent for Code Question Answering Data Production](publication/icse25seip)* is accepted by the [SEIP track of ICSE 2025](https://conf.researchr.org/track/icse-2025/icse-2025-software-engineering-in-practice).
+  content_zh: |
+    我们的论文 *[DialogAgent: An Auto-engagement Agent for Code Question Answering Data Production](publication/icse25seip)* 被[ICSE 2025 SEIP方向](https://conf.researchr.org/track/icse-2025/icse-2025-software-engineering-in-practice)录用。
+
+- date: "2024-11-29"
+  title_en: "Paper accepted by [COLING 2025](https://coling2025.org/)"
+  title_zh: "论文被[COLING 2025](https://coling2025.org/)录用"
+  content_en: |
+    Our paper *[Prompting Large Language Models to Tackle the Full Software Development Lifecycle: A Case Study](publication/coling25)* is accepted by [COLING 2025](https://coling2025.org/).
+  content_zh: |
+    我们的论文 *[Prompting Large Language Models to Tackle the Full Software Development Lifecycle: A Case Study](publication/coling25)* 被[COLING 2025](https://coling2025.org/)录用。
+
+- date: "2024-11-12"
+  title_en: "[AI IDE Workshop](https://conf.researchr.org/home/fse-2025/ai-ide-2025) accepted by [FSE 2025](https://conf.researchr.org/home/fse-2025)"
+  title_zh: "[AI IDE研讨会](https://conf.researchr.org/home/fse-2025/ai-ide-2025)被[FSE 2025](https://conf.researchr.org/home/fse-2025)接收"
+  content_en: |
+    Please consider submitting paper to us! See you in Norway!
+  content_zh: |
+    欢迎投稿！挪威见！
+
+- date: "2024-08-04"
+  title_en: "Paper *[RepoSim](paper:peng2024reposim)* accepted by [ASE 2024 NIER Track](https://conf.researchr.org/track/ase-2024/ase-2024-nier-track)"
+  title_zh: "论文 *[RepoSim](paper:peng2024reposim)* 被[ASE 2024 NIER方向](https://conf.researchr.org/track/ase-2024/ase-2024-nier-track)录用"
+  content_en: |
+    Our paper *[RepoSim: Evaluating Prompt Strategies for Code Completion via User Behavior Simulation](publication/ase24nier)* is accepted by the [NIER track of ASE 2024](https://conf.researchr.org/track/ase-2024/ase-2024-nier-track).
+  content_zh: |
+    我们的论文 *[RepoSim: Evaluating Prompt Strategies for Code Completion via User Behavior Simulation](publication/ase24nier)* 被[ASE 2024 NIER方向](https://conf.researchr.org/track/ase-2024/ase-2024-nier-track)录用。
+
+- date: "2024-06-14"
+  title_en: "Invited to join the organisation committee of [APR@ICSE 2025](https://program-repair.org/workshop-2025/)"
+  title_zh: "受邀加入[APR@ICSE 2025](https://program-repair.org/workshop-2025/)组织委员会"
+  content_en: |
+    Please consider submitting your paper to the workshop!
+  content_zh: |
+    欢迎向研讨会投稿！
+
+- date: "2024-04-18"
+  title_en: "Paper *[Neat](paper:tao2024neat)* accepted by [FSE 2024 Industry Track](https://conf.researchr.org/track/fse-2024/fse-2024-industry)"
+  title_zh: "论文 *[Neat](paper:tao2024neat)* 被[FSE 2024工业界方向](https://conf.researchr.org/track/fse-2024/fse-2024-industry)录用"
+  content_en: |
+    Our paper *[Neat: Mobile App Layout Similarity Comparison based on Graph Convolutional Networks](publication/fse24)* is accepted by the [Industry Track of FSE 2024](https://conf.researchr.org/track/fse-2024/fse-2024-industry).
+  content_zh: |
+    我们的论文 *[Neat: Mobile App Layout Similarity Comparison based on Graph Convolutional Networks](publication/fse24)* 被[FSE 2024工业界方向](https://conf.researchr.org/track/fse-2024/fse-2024-industry)录用。
+
+- date: "2024-04-16"
+  title_en: "Invited to join the program committee of [FSE 2025](https://conf.researchr.org/track/fse-2025/fse-2025-research-papers)"
+  title_zh: "受邀加入[FSE 2025](https://conf.researchr.org/track/fse-2025/fse-2025-research-papers)程序委员会"
+  content_en: ""
+  content_zh: ""
+
+- date: "2023-12-21"
+  title_en: "Paper *[Hawkeye](paper:peng2024hawkeye)* accepted by [ICSE 2024 SEIP Track](https://conf.researchr.org/track/icse-2024/icse-2024-software-engineering-in-practice)"
+  title_zh: "论文 *[Hawkeye](paper:peng2024hawkeye)* 被[ICSE 2024 SEIP方向](https://conf.researchr.org/track/icse-2024/icse-2024-software-engineering-in-practice)录用"
+  content_en: |
+    Our paper *[Hawkeye: Change-targeted Testing for Android Apps based on Deep Reinforcement Learning](publication/icse24seip)* is accepted by the [SEIP track of ICSE 2024](https://conf.researchr.org/track/icse-2024/icse-2024-software-engineering-in-practice).
+  content_zh: |
+    我们的论文 *[Hawkeye: Change-targeted Testing for Android Apps based on Deep Reinforcement Learning](publication/icse24seip)* 被[ICSE 2024 SEIP方向](https://conf.researchr.org/track/icse-2024/icse-2024-software-engineering-in-practice)录用。
+
+- date: "2023-08-08"
+  title_en: "Paper accepted by [ASE 2023](https://conf.researchr.org/home/ase-2023)"
+  title_zh: "论文被[ASE 2023](https://conf.researchr.org/home/ase-2023)录用"
+  content_en: |
+    Our paper *[Effective Concurrency Testing for Go via Directional Primitive-constrained Interleaving Exploration](publication/ase23)* is accepted by [ASE 2023](https://conf.researchr.org/home/ase-2023).
+  content_zh: |
+    我们的论文 *[Effective Concurrency Testing for Go via Directional Primitive-constrained Interleaving Exploration](publication/ase23)* 被[ASE 2023](https://conf.researchr.org/home/ase-2023)录用。
+
+- date: "2023-07-31"
+  title_en: "Paper *[AG3](paper:liang2023ag3)* accepted by [FSE 2023 Industry Track](https://2023.esec-fse.org/track/fse-2023-industry)"
+  title_zh: "论文 *[AG3](paper:liang2023ag3)* 被[FSE 2023工业界方向](https://2023.esec-fse.org/track/fse-2023-industry)录用"
+  content_en: |
+    Our paper *[AG3: Automated Game GUI Text Glitch Detection based on Computer Vision](publication/fse23)* is accepted by the [Industry Track of FSE 2023](https://2023.esec-fse.org/track/fse-2023-industry).
+  content_zh: |
+    我们的论文 *[AG3: Automated Game GUI Text Glitch Detection based on Computer Vision](publication/fse23)* 被[FSE 2023工业界方向](https://2023.esec-fse.org/track/fse-2023-industry)录用。
+
+- date: "2023-04-28"
+  title_en: "Paper *[NxtUnit](paper:wang2023nxtunit)* accepted by [EASE 2023 Industry Track](https://conf.researchr.org/track/ease-2023/ease-2023-industry)"
+  title_zh: "论文 *[NxtUnit](paper:wang2023nxtunit)* 被[EASE 2023工业界方向](https://conf.researchr.org/track/ease-2023/ease-2023-industry)录用"
+  content_en: |
+    Our paper *[NxtUnit: Automated Unit Test Generation for Go](publication/ease23)* is accepted by the [Industry Track of EASE 2023](https://conf.researchr.org/track/ease-2023/ease-2023-industry).
+  content_zh: |
+    我们的论文 *[NxtUnit: Automated Unit Test Generation for Go](publication/ease23)* 被[EASE 2023工业界方向](https://conf.researchr.org/track/ease-2023/ease-2023-industry)录用。
+
+- date: "2022-12-19"
+  title_en: "Paper accepted by [TSE](https://www.computer.org/csdl/journal/ts)"
+  title_zh: "论文被[TSE](https://www.computer.org/csdl/journal/ts)录用"
+  content_en: |
+    Our paper *[Characterizing and Finding System Setting-Related Defects in Android Apps](publication/tse23/tse23.pdf)* is accepted by [TSE](https://www.computer.org/csdl/journal/ts).
+  content_zh: |
+    我们的论文 *[Characterizing and Finding System Setting-Related Defects in Android Apps](publication/tse23/tse23.pdf)* 被[TSE](https://www.computer.org/csdl/journal/ts)录用。
+
+- date: "2022-08-08"
+  title_en: "Paper *[Fastbot2](paper:lv2022fastbot2)* accepted by [ASE 2022 Industry Track](https://conf.researchr.org/track/ase-2022/ase-2022-industry-showcase)"
+  title_zh: "论文 *[Fastbot2](paper:lv2022fastbot2)* 被[ASE 2022工业界方向](https://conf.researchr.org/track/ase-2022/ase-2022-industry-showcase)录用"
+  content_en: |
+    Our paper *[Fastbot2: Reusable Automated Model-based GUI Testing for Android Enhanced by Reinforcement Learning](publication/ase22/)* is accepted by the [Industry Track of ASE 2022](https://conf.researchr.org/track/ase-2022/ase-2022-industry-showcase).
+  content_zh: |
+    我们的论文 *[Fastbot2: Reusable Automated Model-based GUI Testing for Android Enhanced by Reinforcement Learning](publication/ase22/)* 被[ASE 2022工业界方向](https://conf.researchr.org/track/ase-2022/ase-2022-industry-showcase)录用。
+
+- date: "2022-06-22"
+  title_en: "Two papers accepted by [ICSME 2022 Industry Track](https://icsme.computer.org/2022/)"
+  title_zh: "两篇论文被[ICSME 2022工业界方向](https://icsme.computer.org/2022/)录用"
+  content_en: |
+    Our papers *[MUBot: Learning to Test Large-Scale Commercial Android Apps like a Human](publication/icsme22b/)* and *[Automated Server Testing: an Industrial Experience Report](publication/icsme22a/)* are accepted by the [Industry Track of ICSME 2022](https://icsme.computer.org/2022/).
+  content_zh: |
+    我们的论文 *[MUBot: Learning to Test Large-Scale Commercial Android Apps like a Human](publication/icsme22b/)* 和 *[Automated Server Testing: an Industrial Experience Report](publication/icsme22a/)* 被[ICSME 2022工业界方向](https://icsme.computer.org/2022/)录用。
+
+- date: "2022-05-19"
+  title_en: "Invited to give a talk on mobile app testing at University of Edinburgh"
+  title_zh: "受邀在爱丁堡大学做移动应用测试报告"
+  content_en: ""
+  content_zh: ""
+
+- date: "2022-09-29"
+  title_en: "Invited to give a talk on mobile app testing at ECNU"
+  title_zh: "受邀在华东师范大学做移动应用测试报告"
+  content_en: ""
+  content_zh: ""
+
+- date: "2021-07-05"
+  title_en: "Joined ByteDance as a Tech Expert / Senior Researcher within the Quality Lab"
+  title_zh: "加入字节跳动质量实验室，担任技术专家/高级研究员"
+  content_en: ""
+  content_zh: ""
+
+- date: "2021-06-30"
+  title_en: "[Paper](https://dl.acm.org/doi/10.1145/3475716.3475779) accepted by [ESEM 2021](https://conf.researchr.org/home/esem-2021)"
+  title_zh: "[论文](https://dl.acm.org/doi/10.1145/3475716.3475779)被[ESEM 2021](https://conf.researchr.org/home/esem-2021)录用"
+  content_en: ""
+  content_zh: ""
+
+- date: "2021-06-15"
+  title_en: "[Paper](https://ieeexplore.ieee.org/abstract/document/9609107/) accepted by [ICSME 2021](https://icsme2021.github.io/)"
+  title_zh: "[论文](https://ieeexplore.ieee.org/abstract/document/9609107/)被[ICSME 2021](https://icsme2021.github.io/)录用"
+  content_en: ""
+  content_zh: ""
+
+- date: "2020-12-28"
+  title_en: "Started project with ByteDance on Android testing"
+  title_zh: "开始与字节跳动合作Android测试项目"
+  content_en: ""
+  content_zh: ""
+
+- date: "2020-11-23"
+  title_en: "Started part-time PL research intern at Huawei Edinburgh Research Centre"
+  title_zh: "在华为爱丁堡研究中心开始兼职编程语言研究实习"
+  content_en: |
+    Mentored by Dan Ghica, the PL group lead.
+  content_zh: |
+    导师为PL组负责人Dan Ghica。
+
+- date: "2020-01-20"
+  title_en: "[Paper](https://dl.acm.org/doi/abs/10.1145/3366428.3380768) accepted by [PPoPP's GPGPU Workshop 2020](https://insight-archlab.github.io/gpgpu.html)"
+  title_zh: "[论文](https://dl.acm.org/doi/abs/10.1145/3366428.3380768)被[PPoPP's GPGPU Workshop 2020](https://insight-archlab.github.io/gpgpu.html)录用"
+  content_en: ""
+  content_zh: ""
+
+- date: "2019-10-28"
+  title_en: "Joined Huawei London Research Centre as a Mobile GPU Intern"
+  title_zh: "加入华为伦敦研究中心担任移动GPU实习生"
+  content_en: |
+    Mentored by Graham Connor, the Chief GPU Scientist.
+  content_zh: |
+    导师为首席GPU科学家Graham Connor。
+
+- date: "2019-09-30"
+  title_en: "Two papers accepted by [APSEC 2019](https://seminar.utmspace.edu.my/apsec2019/)"
+  title_zh: "两篇论文被[APSEC 2019](https://seminar.utmspace.edu.my/apsec2019/)录用"
+  content_en: |
+    Our papers [paper 1](https://ieeexplore.ieee.org/document/8945726) and [paper 2](https://ieeexplore.ieee.org/document/8945725) are accepted by [APSEC 2019](https://seminar.utmspace.edu.my/apsec2019/).
+  content_zh: |
+    我们的论文 [论文1](https://ieeexplore.ieee.org/document/8945726) 和 [论文2](https://ieeexplore.ieee.org/document/8945725) 被[APSEC 2019](https://seminar.utmspace.edu.my/apsec2019/)录用。
+
+- date: "2019-07-31"
+  title_en: "Released [Sif](https://github.com/chao-peng/Sif) - a code analysis and instrumentation framework for Solidity smart contracts"
+  title_zh: "发布[Sif](https://github.com/chao-peng/Sif) - Solidity智能合约代码分析和插桩框架"
+  content_en: ""
+  content_zh: ""
+
+- date: "2019-05-30"
+  title_en: "PhD research proposal accepted by [ISSTA 2019 Doctoral Symposium](https://conf.researchr.org/track/issta-2019/issta-2019-Doctoral-Symposium-)"
+  title_zh: "博士研究计划被[ISSTA 2019博士论坛](https://conf.researchr.org/track/issta-2019/issta-2019-Doctoral-Symposium-)接收"
+  content_en: |
+    My PhD research proposal *[On the Correctness of GPU programs](publication/issta19ds/)* is accepted by [ISSTA 2019 Doctoral Symposium](https://conf.researchr.org/track/issta-2019/issta-2019-Doctoral-Symposium-).
+  content_zh: |
+    我的博士研究计划 *[On the Correctness of GPU programs](publication/issta19ds/)* 被[ISSTA 2019博士论坛](https://conf.researchr.org/track/issta-2019/issta-2019-Doctoral-Symposium-)接收。
+
+- date: "2019-01-24"
+  title_en: "Paper *[CLTestCheck](paper:peng2019cltestcheck)* accepted by [FASE 2019](https://etaps.org/2019/fase.html)"
+  title_zh: "论文 *[CLTestCheck](paper:peng2019cltestcheck)* 被[FASE 2019](https://etaps.org/2019/fase.html)录用"
+  content_en: |
+    Our paper *[CLTestCheck: Measuring Test Effectiveness for GPU Kernels](publication/fase19/)* is accepted by [FASE 2019](https://etaps.org/2019/fase.html).
+  content_zh: |
+    我们的论文 *[CLTestCheck: Measuring Test Effectiveness for GPU Kernels](publication/fase19/)* 被[FASE 2019](https://etaps.org/2019/fase.html)录用。
+
+- date: "2017-09-01"
+  title_en: "Started PhD at University of Edinburgh"
+  title_zh: "在爱丁堡大学开始博士学习"
+  content_en: |
+    Started my PhD at University of Edinburgh with Dr. Ajitha Rajan fully funded by School of Informatics Scholarship.
+  content_zh: |
+    在爱丁堡大学开始博士学习，导师为Ajitha Rajan博士，获得信息学院全额奖学金资助。
+
+- date: "2016-11-17"
+  title_en: "Team EPCC selected for [ISC Student Cluster Competition](https://www.hpcadvisorycouncil.com/events/2017/isc17-student-cluster-competition/) final round"
+  title_zh: "EPCC团队入选[ISC学生集群竞赛](https://www.hpcadvisorycouncil.com/events/2017/isc17-student-cluster-competition/)决赛"
+  content_en: ""
+  content_zh: ""

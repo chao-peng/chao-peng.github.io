@@ -1,0 +1,106 @@
+name_en: "Chao Peng"
+name_zh: "彭超"
+title_en: "Principal Researcher"
+title_zh: "专家研究员"
+affiliation_en: "Tencent"
+affiliation_zh: "Tencent"
+email: "base64:b3JnLGFjbSxjaGFvLnBlbmc="
+photo: "images/avatar.jpg"
+
+social:
+  google_scholar: "https://scholar.google.com/citations?user=HoVGmNMAAAAJ&hl=en"
+  github: "https://github.com/chao-peng"
+  twitter: "https://twitter.com/chao_peng_"
+  linkedin: "https://www.linkedin.com/in/chao-peng-uoe/"
+  dblp: "https://dblp.org/pid/85/6436-2.html"
+
+bio_en: |
+  I am a Principal Researcher at [CodeBuddy](https://www.codebuddy.ai/home)/[WorkBuddy](https://www.codebuddy.cn/work/), [Tencent (腾讯)](https://www.tencent.com). I am also a Visiting Researcher at [Laboratory for Foundations of Computer Science (LFCS)](http://wcms.inf.ed.ac.uk/lfcs), [The University of Edinburgh](https://www.ed.ac.uk/). I received my PhD degree from LFCS under supervision of [Prof. Ajitha Rajan](http://homepages.inf.ed.ac.uk/arajan). I previously served as a Principal Researcher at ByteDance, where I founded the [Software Engineering Lab](https://se-research.bytedance.com) and led research on AI agents for software engineering, under the supervision of Ping Yang (now the founder of [TokenInfinity](https://www.tokfinity.com/)) and Xia Liu.
+
+  My work appears in premier venues such as ICSE, FSE, ASE, ACL, NeurIPS and I serve/served on ICSE/FSE/ASE/ISSTA program committees, as General Chair for AIware 2027, Steering Committee member of AIware, Program co-chair for AIware 2026, and Industry Track co-chair for FORGE 2026. I received the ACM SIGSOFT Distinguished Paper Award (FSE 2026) and the ACM SIGSOFT Distinguished Reviewer Award (FSE 2025).
+
+  Outside of work, I enjoy going to the gym.
+
+bio_zh: |
+  我是 [Tencent (腾讯)](https://www.tencent.com)[CodeBuddy](https://www.codebuddy.ai/home)/[WorkBuddy](https://www.codebuddy.cn/work/) 的专家研究员，同时担任[爱丁堡大学](https://www.ed.ac.uk/)[计算机基础科学实验室（LFCS）](http://wcms.inf.ed.ac.uk/lfcs)访问研究员。我在 LFCS 获得了博士学位，博士导师是 [Ajitha Rajan 教授](http://homepages.inf.ed.ac.uk/arajan)。我曾在字节跳动担任专家研究员，创立[软件工程实验室](https://se-research.bytedance.com)，并带领团队开展软件工程 AI 智能体研究。在此期间，我在杨萍（现为 [TokenInfinity](https://www.tokfinity.com/) 创始人）和刘夏的指导下工作。
+
+  我的研究成果发表于 ICSE、FSE、ASE、ACL、NeurIPS 等顶级会议。我曾/正在担任 ICSE、FSE、ASE、ISSTA 等会议的程序委员会成员，同时担任 AIware 2027 大会主席、AIware 指导委员会成员、AIware 2026 程序委员会联合主席以及 FORGE 2026 工业论坛联合主席。我获得了 ACM SIGSOFT 杰出论文奖（FSE 2026）和 ACM SIGSOFT 杰出审稿人奖（FSE 2025）。
+
+research_areas:
+  - id: "AI4SE"
+    name_en: "AI for Software Engineering"
+    name_zh: "人工智能与软件工程"
+    description_en: "Applying AI/ML techniques to solve software engineering problems"
+    description_zh: "应用人工智能/机器学习技术解决软件工程问题"
+  - id: "ProgramRepair"
+    name_en: "Program Repair"
+    name_zh: "程序修复"
+    description_en: "Automatically fixing bugs in software"
+    description_zh: "自动修复软件中的缺陷"
+  - id: "CodeGen"
+    name_en: "Code Generation"
+    name_zh: "代码生成"
+    description_en: "Generating code from natural language or other specifications"
+    description_zh: "从自然语言或其他规范生成代码"
+
+teaching:
+  - role_en: "Part-time Postgraduate Student Mentor"
+    role_zh: "兼职研究生导师"
+    institution_en: "School of Computer Science, Fudan University"
+    institution_zh: "复旦大学计算机科学学院"
+    period: "Mar 2022 - Present"
+
+  - role_en: "Sub-supervisor"
+    role_zh: "副导师"
+    institution_en: "MSc Projects. School of Informatics, the University of Edinburgh"
+    institution_zh: "硕士项目。爱丁堡大学信息学院"
+    period: "Apr 2018 - Aug 2018, Apr 2019 - Aug 2019"
+
+  - role_en: "Teaching Assistant, Tutor and Marker"
+    role_zh: "助教、辅导员和评分员"
+    institution_en: "Software Testing. School of Informatics, the University of Edinburgh"
+    institution_zh: "软件测试。爱丁堡大学信息学院"
+    period: "Jan 2018 - Apr 2018, Jan 2019 - Apr 2019, Jan 2021 - Apr 2021"
+
+  - role_en: "Marker"
+    role_zh: "评分员"
+    institution_en: "Computer Programming Skills and Concepts. School of Informatics, the University of Edinburgh"
+    institution_zh: "计算机编程技能与概念。爱丁堡大学信息学院"
+    period: "Nov 2017 - Dec 2017, Dec 2018 - Jan 2019"
+
+  - role_en: "Demonstrator"
+    role_zh: "演示员"
+    institution_en: "Introduction to Java Programming. School of Informatics, the University of Edinburgh"
+    institution_zh: "Java编程入门。爱丁堡大学信息学院"
+    period: "Sep 2017 - Dec 2017, Sep 2018 - Dec 2018"
+
+awards:
+  scholarships:
+    - title_en: "School of Informatics Scholarship (fully-funded PhD scholarship)"
+      title_zh: "信息学院奖学金（全额资助博士奖学金）"
+    - title_en: "Outstanding Graduate Scholarship at Xuzhou University of Technology"
+      title_zh: "徐州工程学院优秀毕业生奖学金"
+    - title_en: "China National Scholarship of 2014/15 Academic Year"
+      title_zh: "2014/15学年国家奖学金"
+    - title_en: "China National Encouragement Scholarship of 2013/14 Academic Year"
+      title_zh: "2013/14学年国家励志奖学金"
+    - title_en: "China National Scholarship of 2012/13 Academic Year"
+      title_zh: "2012/13学年国家奖学金"
+  honours:
+    - title_en: "Spot Bonus at ByteDance"
+      title_zh: "字节跳动即时奖金"
+    - title_en: "Nominee for Teaching Awards: Best Student Who Tutors Award"
+      title_zh: "教学奖提名：最佳学生辅导员奖"
+    - title_en: "Certificate of Achievement for Participating in the 6th Annual HPCAC Student Cluster Competition"
+      title_zh: "第六届HPCAC学生集群竞赛参与证书"
+    - title_en: "Top Ten Role Models of Study in Xuzhou University of Technology"
+      title_zh: "徐州工程学院十大学习标兵"
+    - title_en: "Excellent Graduate of Xuzhou University of Technology"
+      title_zh: "徐州工程学院优秀毕业生"
+    - title_en: "Jiangsu Province-Level Excellent Student Cadre"
+      title_zh: "江苏省优秀学生干部"
+
+field_en: "Software engineering"
+field_zh: "软件工程"
+summary_en: "I study AI-powered software (AIware), focusing on its reliability, usability, maintainability, observability, and cost."
+summary_zh: "我研究 AI 驱动的软件（AIware），关注这类软件的可靠性、易用性、可维护性、可观测性和成本。"

@@ -1,0 +1,44 @@
+talks:
+  - date: "2024-02-01"
+    title_en: "Neural Program Repair: From Theory to Practice"
+    title_zh: "神经程序修复：从理论到实践"
+    venue_en: "Google Research, Mountain View"
+    venue_zh: "谷歌研究院，山景城"
+    type: "invited"
+
+  - date: "2023-12-10"
+    title_en: "Large Language Models for Software Engineering"
+    title_zh: "大语言模型在软件工程中的应用"
+    venue_en: "Microsoft Research Asia, Beijing"
+    venue_zh: "微软亚洲研究院，北京"
+    type: "invited"
+
+  - date: "2023-09-15"
+    title_en: "Code Generation with LLMs"
+    title_zh: "基于大语言模型的代码生成"
+    venue_en: "FSE 2023, San Francisco"
+    venue_zh: "FSE 2023，旧金山"
+    type: "conference"
+
+conferences_attended:
+  - name: "ICSE 2024"
+    location_en: "Lisbon, Portugal"
+    location_zh: "葡萄牙里斯本"
+    date: "2024-04"
+
+  - name: "FSE 2023"
+    location_en: "San Francisco, USA"
+    location_zh: "美国旧金山"
+    date: "2023-12"
+
+  - name: "ASE 2023"
+    location_en: "Luxembourg"
+    location_zh: "卢森堡"
+    date: "2023-09"
+
+workshops:
+  - date: "2024-04"
+    name_en: "AI4SE Workshop @ ICSE 2024"
+    name_zh: "ICSE 2024 AI4SE研讨会"
+    role_en: "Organizer & Speaker"
+    role_zh: "组织者与演讲者"

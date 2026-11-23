@@ -1,0 +1,116 @@
+featured:
+  - area: LLM4SE
+    publications:
+      - bibkey: liu2026graphlocator
+        introduction_en: "Graph-guided causal reasoning for issue localization."
+        introduction_zh: "利用图引导的因果推理定位问题根因及其涉及的代码。"
+      - bibkey: gao2025trae
+        introduction_en: "Technical report of Trae Agent, SOTA LLM-based agent on SWE-bench Verified."
+        introduction_zh: "Trae Agent 技术报告：在 SWE-bench Verified 上达到领先水平的大语言模型智能体。"
+      - bibkey: chu2026terminalworld
+        introduction_en: "A scalable data engine that reverse-engineers evaluation tasks from in-the-wild terminal recordings."
+        introduction_zh: "一个可扩展的数据引擎，从真实终端录屏中逆向构建评测任务。"
+      - bibkey: gao2026more
+        introduction_en: "Studies turn-control strategies that reduce coding-agent costs while preserving task-solving effectiveness."
+        introduction_zh: "研究轮次控制策略，在保持任务解决能力的同时降低编程智能体成本。"
+      - bibkey: ma2026tool
+        introduction_en: "Trains issue-localization agents to perform multi-step repository search through interactive retrieval tools."
+        introduction_zh: "通过交互式检索工具训练问题定位智能体执行多步代码仓库搜索。"
+      - bibkey: ma2025sorft
+        introduction_en: "Trains open-source models for issue resolution through supervised and reinforcement learning over structured subtasks."
+        introduction_zh: "通过面向结构化子任务的监督学习与强化学习，训练开源模型解决软件问题。"
+      - bibkey: li2025prompting
+        introduction_en: "Examines how prompting can guide large language models across the complete software development lifecycle."
+        introduction_zh: "探索如何通过提示引导大语言模型完成软件开发全生命周期任务。"
+      - bibkey: hu2025reporun
+        introduction_en: "Builds executable repository environments at scale by iteratively generating Docker configurations and running tests."
+        introduction_zh: "通过迭代生成 Docker 配置并运行测试，大规模构建可执行的代码仓库环境。"
+      - bibkey: meng2026empirical
+        introduction_en: "Systematically evaluates leading LLM agents for automated bug fixing and analyzes the factors behind their performance."
+        introduction_zh: "系统评估主流大语言模型智能体的自动缺陷修复能力，并分析其性能影响因素。"
+
+  - area: SoftwareTesting
+    publications:
+      - bibkey: peng2019cltestcheck
+        introduction_en: "Introduces coverage- and mutation-based criteria for measuring the effectiveness of OpenCL kernel test suites."
+        introduction_zh: "提出基于覆盖率与变异测试的准则，用于衡量 OpenCL 内核测试套件的有效性。"
+      - bibkey: akca2019solanalyser
+        introduction_en: "Combines static and dynamic analysis to automatically detect vulnerabilities in Solidity smart contracts."
+        introduction_zh: "结合静态与动态分析，自动检测 Solidity 智能合约中的漏洞。"
+      - bibkey: jiang2023effective
+        introduction_en: "Exposes Go concurrency bugs by directing interleaving exploration around synchronization primitives."
+        introduction_zh: "围绕同步原语定向探索线程交错，以发现 Go 并发缺陷。"
+      - bibkey: lv2022fastbot2
+        introduction_en: "Reuses learned app models and reinforcement learning to accelerate continuous GUI testing across Android app versions."
+        introduction_zh: "复用已学习的应用模型并结合强化学习，加速跨 Android 应用版本的持续 GUI 测试。"
+      - bibkey: peng2024hawkeye
+        introduction_en: "Uses deep reinforcement learning to target change-impacted GUI elements when testing Android app updates."
+        introduction_zh: "利用深度强化学习，在测试 Android 应用更新时定向探索受变更影响的 GUI 元素。"
+      - bibkey: peng2022mubot
+        introduction_en: "Learns human-like interaction strategies to improve GUI testing of large-scale commercial Android apps."
+        introduction_zh: "学习类人交互策略，以改进大型商业 Android 应用的 GUI 测试。"
+
+topics:
+  - area: AI4SE
+    area_en: "AI for Software Engineering"
+    short_en: "AI for SE"
+    area_zh: "人工智能与软件工程"
+
+  - area: LLM4SE
+    area_en: "LLMs for Software Engineering"
+    short_en: "LLMs for SE"
+    area_zh: "大语言模型与软件工程"
+
+  - area: SoftwareAgents
+    area_en: "Software Engineering Agents"
+    short_en: "Software agents"
+    area_zh: "软件工程智能体"
+
+  - area: IssueResolution
+    area_en: "Issue Resolution & Program Repair"
+    short_en: "Issue resolution & repair"
+    area_zh: "问题解决与程序修复"
+
+  - area: CodeGeneration
+    area_en: "Code Generation & Completion"
+    short_en: "Code generation"
+    area_zh: "代码生成与补全"
+
+  - area: CodeUnderstanding
+    area_en: "Code Understanding & QA"
+    short_en: "Code understanding"
+    area_zh: "代码理解与问答"
+
+  - area: BenchmarkEvaluation
+    area_en: "Benchmarks & Evaluation"
+    short_en: "Benchmarks & evaluation"
+    area_zh: "基准与评测"
+
+  - area: ModelTrainingAdaptation
+    area_en: "Model Training & Adaptation"
+    short_en: "Training & adaptation"
+    area_zh: "模型训练与适配"
+
+  - area: BlockchainSmartContracts
+    area_en: "Blockchain & Smart Contracts"
+    short_en: "Smart contracts"
+    area_zh: "区块链与智能合约"
+
+  - area: MobileSoftware
+    area_en: "Mobile Software"
+    short_en: "Mobile software"
+    area_zh: "移动软件"
+
+  - area: Concurrency
+    area_en: "Concurrency"
+    area_zh: "并发程序"
+
+  - area: SoftwareTesting
+    area_en: "Software Testing"
+    short_en: "Software testing"
+    area_zh: "软件测试"
+
+  - area: ParallelGPUComputing
+    area_en: "Parallel & GPU Computing"
+    short_en: "Parallel & GPU"
+    area_zh: "并行与 GPU 计算"
