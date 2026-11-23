@@ -191,6 +191,10 @@ test('each catalog indexes the paper title, summaries, and topic names in both l
       .match(/<article\b[^>]*\bdata-search="([^"]*)"/)?.[1]
       .toLowerCase();
     assert.ok(index);
+    const brief = html.match(/<details class="paper-brief">([\s\S]*?)<\/details>/)?.[1];
+    assert.ok(brief);
+    const description = lang === 'zh' ? '研究并行优化技术。' : paper.misc_description;
+    assert.ok(brief.includes(`<p lang="${lang}">${esc(description)}</p>`));
     for (const term of [
       'owl study',
       'investigates parallel',
@@ -320,4 +324,37 @@ test('a delegated BibTeX button copies the adjacent citation and confirms succes
   assert.equal(source.hidden, true);
   reset();
   assert.equal(label.textContent, 'BibTeX');
+});
+
+test('clicking a paper toggles its brief and leaves controls and text selection alone', () => {
+  const brief = { open: false };
+  const card = { querySelector: () => brief };
+  let click;
+  const results = { addEventListener: (event, listener) => { if (event === 'click') click = listener; } };
+  const document = {
+    getElementById: (id) => id === 'publication-results' ? results : null,
+    addEventListener() {},
+  };
+  let selection = '';
+  const window = { getSelection: () => selection };
+  const client = readFileSync(new URL('../src/publications-client.js', import.meta.url), 'utf8');
+  runInNewContext(client, { document, window });
+  const clickTarget = (type) => click({ target: {
+    closest(selector) {
+      if (selector === '.publication-card') return card;
+      return selector.split(', ').includes(type) ? this : null;
+    },
+  } });
+  clickTarget('h3');
+  assert.equal(brief.open, true);
+  for (const type of ['a', 'button', 'summary', '.bib-source']) {
+    clickTarget(type);
+    assert.equal(brief.open, true);
+  }
+  selection = 'selected text';
+  clickTarget('p');
+  assert.equal(brief.open, true);
+  selection = '';
+  clickTarget('p');
+  assert.equal(brief.open, false);
 });

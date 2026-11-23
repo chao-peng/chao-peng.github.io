@@ -202,17 +202,30 @@ function ranking(paper, lang) {
   return `<span class="rank-badge rank-${match[1].toLowerCase()}"${match[2] ? ` title="${eventTitle}"` : ''}>CCF-${match[1]}</span>`;
 }
 
-function catalogCard(paper, lang, ownerName, searchText) {
+export function paperBrief(paper, lang, descriptions = {}) {
+  const translation = lang === 'zh' && (descriptions[paper.key] || paper.misc_description_zh);
+  return translation
+    ? { text: translation, lang: 'zh' }
+    : { text: paper.misc_description || '', lang: 'en' };
+}
+
+function catalogCard(paper, lang, ownerName, searchText, descriptions) {
   const pages = String(paper.pages || '').replace(/(\d)-+(?=\d)/g, '$1–');
   const pageText = pages
     ? ` · ${lang === 'zh' ? '页码 ' : 'pp. '}${esc(pages)}`
     : '';
+  const brief = paperBrief(paper, lang, descriptions);
+  const briefLabel = lang === 'zh' ? '论文简介' : 'Brief description';
   return `<article class="publication-card" id="${esc(paper.key)}" data-topics="${esc(paper.topics.join(' '))}" data-search="${esc(searchText)}">
     <div class="paper-meta"><span class="venue-badge">${esc(paper.prefix)}</span>${ranking(paper, lang)}</div>
     <h3>${esc(paper.title)}</h3>
     <p class="paper-authors">${renderAuthors(paper, lang, ownerName)}</p>
     <p class="paper-venue">${esc(paper.venue)}${pageText}</p>
     ${recognition(paper, lang)}${renderResources(paper, lang)}
+    ${brief.text ? `<details class="paper-brief">
+      <summary aria-label="${esc(briefLabel + ' · ' + paper.title)}" title="${briefLabel}">${icon('chevron-down', 16)}</summary>
+      <div><p lang="${brief.lang}">${esc(brief.text)}</p></div>
+    </details>` : ''}
   </article>`;
 }
 
@@ -272,7 +285,7 @@ export function renderPublications(
   const sections = [...groups]
     .map(
       ([year, entries]) =>
-        `<section class="publication-year" id="year-${year}"><h2 class="publication-year-title">${year}</h2><div class="publication-list">${entries.map((paper) => catalogCard(paper, lang, ownerName, searchText(paper))).join('')}</div></section>`,
+        `<section class="publication-year" id="year-${year}"><h2 class="publication-year-title">${year}</h2><div class="publication-list">${entries.map((paper) => catalogCard(paper, lang, ownerName, searchText(paper), descriptions)).join('')}</div></section>`,
     )
     .join('');
   return `<div class="publications-page">

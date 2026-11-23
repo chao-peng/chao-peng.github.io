@@ -1117,6 +1117,7 @@ footer {
   gap: 13px;
 }
 .publication-card {
+  position: relative;
   border: 1px solid var(--line);
   border-radius: 7px;
   background: var(--white);
@@ -1131,6 +1132,60 @@ footer {
   flex-wrap: wrap;
   gap: 6px;
   margin-bottom: 9px;
+}
+.publication-card:has(.paper-brief) {
+  cursor: pointer;
+}
+.publication-card:has(.paper-brief) .paper-meta {
+  padding-inline-end: 30px;
+}
+.paper-brief summary {
+  position: absolute;
+  inset-block-start: 12px;
+  inset-inline-end: 12px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: var(--violet);
+  cursor: pointer;
+  list-style: none;
+}
+.paper-brief summary::-webkit-details-marker {
+  display: none;
+}
+.publication-card:hover .paper-brief summary,
+.paper-brief summary:focus-visible {
+  background: var(--lilac);
+}
+.paper-brief summary svg {
+  transition: transform 180ms ease;
+}
+.paper-brief[open] summary svg {
+  transform: rotate(180deg);
+}
+.paper-brief::details-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 200ms ease, opacity 200ms ease, content-visibility 200ms allow-discrete;
+}
+.paper-brief[open]::details-content {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+.paper-brief > div {
+  min-height: 0;
+  overflow: hidden;
+}
+.paper-brief p {
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
 }
 .rank-a {
   background: #e9efe5;
@@ -1234,29 +1289,32 @@ footer {
 }
 .research-intro {
   grid-column: 2;
-  position: relative;
   margin-block-end: 20px;
   padding: 14px clamp(30px, 3vw, 44px);
-  border-radius: 5px;
-  background: #f3eff5;
   font-size: 16px;
   line-height: 1.75;
 }
-.research-intro::before,
-.research-intro::after {
+.research-intro,
+.citation-description {
+  position: relative;
+  border-radius: 5px;
+  background: #f3eff5;
+}
+:is(.research-intro, .citation-description)::before,
+:is(.research-intro, .citation-description)::after {
   position: absolute;
   block-size: 0.55em;
   color: #9b85b2;
-  font: 400 clamp(36px, 3.4vw, 46px) / 1 var(--serif);
+  font: 400 var(--quote-size, clamp(36px, 3.4vw, 46px)) / 1 var(--serif);
   pointer-events: none;
   user-select: none;
 }
-.research-intro::before {
+:is(.research-intro, .citation-description)::before {
   content: '“' / '';
   inset-block-start: 0.14em;
   inset-inline-start: 0.2em;
 }
-.research-intro::after {
+:is(.research-intro, .citation-description)::after {
   content: '”' / '';
   inset-block-end: 0.22em;
   inset-inline-end: 0.2em;
@@ -1338,8 +1396,11 @@ footer {
   margin: 10px 0;
 }
 .citation-description {
+  --quote-size: 30px;
+  margin-block-end: 12px;
+  padding: 10px 26px;
   font-size: 14px;
-  line-height: 1.55;
+  line-height: 1.6;
 }
 .citation-award {
   display: inline-block;
@@ -1885,5 +1946,8 @@ html[lang='zh-CN'] .hero-summary {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+  .paper-brief::details-content {
+    transition: none;
   }
 }

@@ -1,4 +1,11 @@
 (() => {
+  document.getElementById('publication-results')?.addEventListener('click', (event) => {
+    // Native controls handle their own clicks. Allow readers to select and copy text.
+    if (event.target.closest('a, button, summary, .bib-source') || window.getSelection()?.toString()) return;
+    const brief = event.target.closest('.publication-card')?.querySelector('.paper-brief');
+    if (brief) brief.open = !brief.open;
+  });
+
   const search = document.getElementById('publication-search');
   if (search) {
     const buttons = document.querySelectorAll('[data-topic]');
