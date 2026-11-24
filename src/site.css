@@ -354,7 +354,7 @@ h2 {
   position: relative;
   isolation: isolate;
   justify-self: center;
-  width: clamp(207px, 19vw, 269px);
+  width: clamp(228px, 21vw, 296px);
   padding: 10px 10px 0;
   background: #fffdf7;
   border: 1px solid #dfd9d5;
@@ -1659,7 +1659,7 @@ html[lang='zh-CN'] .hero-summary {
     font-size: 72px;
   }
   .portrait {
-    width: min(100%, 189px);
+    width: min(100%, 208px);
   }
   .hero-role {
     font-size: 15px;
@@ -1751,6 +1751,7 @@ html[lang='zh-CN'] .hero-summary {
 }
 @media (max-width: 580px) {
   .hero-grid {
+    --portrait-width: clamp(98px, 24vw, 130px);
     display: block;
     min-height: 0;
     padding-block: 38px 28px;
@@ -1764,6 +1765,10 @@ html[lang='zh-CN'] .hero-summary {
   }
   .hero-copy {
     position: relative;
+  }
+  .hero-identity {
+    min-height: calc(var(--portrait-width) + 12px);
+    padding-inline-end: calc(var(--portrait-width) + 14px);
   }
   .field-label {
     font-size: 9px;
@@ -1780,7 +1785,6 @@ html[lang='zh-CN'] .hero-summary {
     margin: 13px 0 5px;
   }
   .hero-role {
-    max-width: calc(100% - 108px);
     font-size: 14px;
     line-height: 1.45;
   }
@@ -1791,7 +1795,7 @@ html[lang='zh-CN'] .hero-summary {
     position: absolute;
     right: 3px;
     top: 31px;
-    width: clamp(89px, 22vw, 118px);
+    width: var(--portrait-width);
     padding: 4px 4px 0;
     margin: 0;
   }

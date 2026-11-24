@@ -31,9 +31,11 @@ function hero(profile, lang, researchUrl) {
   return `<section class="hero" id="profile" aria-labelledby="profile-name">
     <div class="hero-pattern" aria-hidden="true"></div>
     <div class="wrap hero-grid"><div class="hero-copy">
-      <p class="field-label"><span aria-hidden="true"></span>${esc(profile['field_' + lang])}</p>
-      <h1 id="profile-name">${styledName}</h1>
-      <p class="hero-role">${esc(profile['title_' + lang])}<span class="role-dot" aria-hidden="true">·</span>${esc(profile['affiliation_' + lang])}</p>
+      <div class="hero-identity">
+        <p class="field-label"><span aria-hidden="true"></span>${esc(profile['field_' + lang])}</p>
+        <h1 id="profile-name">${styledName}</h1>
+        <p class="hero-role">${esc(profile['title_' + lang])}<span class="role-dot" aria-hidden="true">·</span>${esc(profile['affiliation_' + lang])}</p>
+      </div>
       <p class="hero-summary">${esc(profile['summary_' + lang])}</p>
       <div class="hero-actions"><a class="button primary" href="${researchUrl}">${en ? 'Explore research' : '探索研究'} ${icon('arrow-right', 16)}</a>
       ${email(profile.email, en ? 'Email me' : '联系我')}
