@@ -1,5 +1,9 @@
 # Updating the academic homepage
 
+## English style
+
+Use British English throughout the website, including blog posts, news, research summaries, captions and interface text. Use spellings such as `visualisation`, `analyse` and `behaviour`. Use `programme` for a conference or research programme and `program` for software. Write prose dates in day–month–year order. Preserve the original spelling of publication titles, official names, direct quotations, code and URLs.
+
 ## News and articles
 
 Keep short updates in `data/news.yaml`. Put long-form news and blog posts in `articles/` with the Markdown front matter described in the README. To link a homepage update to a published article, set its `article` field to the article’s slug.

@@ -21,7 +21,7 @@ import {
   renderTeam,
   validateTeam,
 } from './team-news.mjs';
-import { loadArticles, renderArticle } from './articles.mjs';
+import { loadArticles, renderArticle, renderBlogs } from './articles.mjs';
 import { renderHome } from './home.mjs';
 import { pageFile, renderPage } from './layout.mjs';
 import { renderPaperPopovers } from './paper-popovers.mjs';
@@ -125,6 +125,7 @@ export function build() {
         year,
       ]),
     );
+    add('blogs', en ? 'Blogs' : '博客', renderBlogs(articles, lang));
     add(
       'team',
       en ? 'Team' : '研究团队',

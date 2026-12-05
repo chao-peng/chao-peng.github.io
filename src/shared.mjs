@@ -63,6 +63,12 @@ function parser(prefix, citationLang) {
     instance.use({
       renderer: {
         link({ href, title, tokens }) {
+          // A linked poster is readable Markdown and becomes a native video player on the site.
+          const poster = tokens.length === 1 && tokens[0].type === 'image' && tokens[0];
+          if (poster && /^(?:[\w-]+\/)*[\w.-]+\.mp4$/i.test(href) &&
+              /^(?:[\w-]+\/)*[\w.-]+\.(?:jpe?g|png|webp)$/i.test(poster.href)) {
+            return `<video controls playsinline preload="none" src="${esc(href)}" poster="${esc(poster.href)}" aria-label="${esc(poster.text)}"><a href="${esc(href)}">${esc(poster.text)}</a></video>`;
+          }
           const label = this.parser.parseInline(tokens);
           if (citationLang && href.startsWith('paper:')) {
             const key = href.slice('paper:'.length);

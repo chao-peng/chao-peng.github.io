@@ -52,7 +52,7 @@ software_testing:
     - id: concurrent-programs
       name_en: Concurrent Programs
       name_zh: 并发程序
-      description_en: I expose Go concurrency defects through directional, synchronization-aware interleaving exploration [[jiang2023effective]] and automate test oracles for determining whether concurrency-bug executions are correct [[tsimpourlas2025go]].
+      description_en: I expose Go concurrency defects through directional, synchronisation-aware interleaving exploration [[jiang2023effective]] and automate test oracles for determining whether concurrency-bug executions are correct [[tsimpourlas2025go]].
       description_zh: 我通过具有方向性且感知同步原语的交错探索发现 Go 并发缺陷 [[jiang2023effective]]，并自动生成测试预言以判断并发缺陷执行是否正确 [[tsimpourlas2025go]]。
       publications:
         - tsimpourlas2025go
@@ -61,7 +61,7 @@ software_testing:
     - id: developer-testing
       name_en: Developer & Service Testing
       name_zh: 开发者与服务测试
-      description_en: I bring automated testing into everyday development through practical unit-test generation for Go [[wang2023nxtunit]] and industrial infrastructure that integrates server-side test generation, execution, and fault localization [[peng2022automated]].
+      description_en: I bring automated testing into everyday development through practical unit-test generation for Go [[wang2023nxtunit]] and industrial infrastructure that integrates server-side test generation, execution, and fault localisation [[peng2022automated]].
       description_zh: 我通过面向 Go 的实用单元测试生成技术将自动化测试融入日常开发 [[wang2023nxtunit]]，并构建集服务端测试生成、执行和故障定位于一体的工业基础设施 [[peng2022automated]]。
       publications:
         - wang2023nxtunit
@@ -102,7 +102,7 @@ llm_for_se:
   narratives:
     evaluation:
       code-completion:
-        text_en: I evaluate code-completion prompts through simulated developer behaviour [[peng2024reposim]] and build repository-level benchmarks from real development contexts [[wu2025repomastereval]]. I study security vulnerabilities in generated code [[li2025safegenbench]], agent-based evaluation of complex code generation [[wang2025agent]], and end-to-end CLI software generation [[hu2026evaluating]]. I also synthesize broader evidence across code foundation models and applications [[yang2025code]].
+        text_en: I evaluate code-completion prompts through simulated developer behaviour [[peng2024reposim]] and build repository-level benchmarks from real development contexts [[wu2025repomastereval]]. I study security vulnerabilities in generated code [[li2025safegenbench]], agent-based evaluation of complex code generation [[wang2025agent]], and end-to-end CLI software generation [[hu2026evaluating]]. I also synthesise broader evidence across code foundation models and applications [[yang2025code]].
         text_zh: 我通过模拟开发者行为评测代码补全提示策略 [[peng2024reposim]]，并从真实开发场景构建仓库级基准 [[wu2025repomastereval]]。我研究生成代码中的安全漏洞 [[li2025safegenbench]]、复杂代码生成的智能体评测方法 [[wang2025agent]]，以及端到端 CLI 软件生成 [[hu2026evaluating]]，并综合分析代码基础模型及其应用的整体研究证据 [[yang2025code]]。
       question-answering:
         text_en: I evaluate repository understanding with multilingual question-answering benchmarks [[hu2024coderepoqa]] and questions that require repository-wide reasoning [[chen2025coreqa]]. I extend this evaluation to fine-grained issue-solving capabilities [[hu2024real]], context-rich code review [[hu2025benchmarking]], and documentation-driven downstream tasks [[wang2026evaluating]], while situating these results within the broader code-intelligence landscape [[yang2025code]].
@@ -115,7 +115,7 @@ llm_for_se:
         text_en: I improve code completion by selecting repository-level context and incorporating developers’ editing history [[guan2024contextmodule]].
         text_zh: 我通过选择仓库级上下文并利用开发者编辑历史来改进代码补全 [[guan2024contextmodule]]。
       agents:
-        text_en: I build end-to-end bug-fixing agents [[liu2024marscode]] and agents that reproduce bugs from issue descriptions [[wang2025aegis]]. Trae Agent, whose open-source implementation has earned **more than 10k GitHub stars**, improves issue resolution through test-time scaling [[gao2025trae]] and ensemble reasoning [[tian2026agent]]. Repo2Run, selected as a **NeurIPS Spotlight**, supports agents with executable repository environments [[hu2025reporun]]. GraphLocator, recipient of an **ACM SIGSOFT Distinguished Paper Award**, improves causal issue localization [[liu2026graphlocator]], while trajectory reduction lowers agent inference cost [[xiao2026improving]]. For long-horizon agents, Ledger turns interaction history into explicit execution state to prevent stale and redundant actions [[wang2026turning]]. With TraceMetis, I reconstruct goal trees from agent logs so readers can trace each goal back to the actions that served it [[zhang2026tracemetis]]. DBCooker specializes coding-agent workflows for database-kernel function synthesis through dependency inspection, interactive planning, and progressive debugging [[zhou2026dbcooker]].
+        text_en: I build end-to-end bug-fixing agents [[liu2024marscode]] and agents that reproduce bugs from issue descriptions [[wang2025aegis]]. Trae Agent, whose open-source implementation has earned **more than 10k GitHub stars**, improves issue resolution through test-time scaling [[gao2025trae]] and ensemble reasoning [[tian2026agent]]. Repo2Run, selected as a **NeurIPS Spotlight**, supports agents with executable repository environments [[hu2025reporun]]. GraphLocator, recipient of an **ACM SIGSOFT Distinguished Paper Award**, improves causal issue localisation [[liu2026graphlocator]], while trajectory reduction lowers agent inference cost [[xiao2026improving]]. For long-horizon agents, Ledger turns interaction history into explicit execution state to prevent stale and redundant actions [[wang2026turning]]. With TraceMetis, I reconstruct goal trees from agent logs so readers can trace each goal back to the actions that served it [[zhang2026tracemetis]]. DBCooker specialises coding-agent workflows for database-kernel function synthesis through dependency inspection, interactive planning, and progressive debugging [[zhou2026dbcooker]].
         text_zh: 我构建端到端缺陷修复智能体 [[liu2024marscode]]，以及根据问题描述自动复现缺陷的智能体 [[wang2025aegis]]。开源实现已获得 **超过 10,000 个 GitHub Stars** 的 Trae Agent 通过测试时扩展 [[gao2025trae]] 和集成推理 [[tian2026agent]] 改进问题解决。获选为 **NeurIPS Spotlight** 的 Repo2Run 为智能体自动搭建可执行的代码仓库环境 [[hu2025reporun]]。获得 **ACM SIGSOFT Distinguished Paper Award** 的 GraphLocator 提升因果问题定位能力 [[liu2026graphlocator]]，而轨迹压缩则降低智能体推理成本 [[xiao2026improving]]。对于长程智能体，Ledger 将交互历史转化为显式执行状态，以避免基于过时信息或重复执行操作 [[wang2026turning]]。在 TraceMetis 中，我和合作者从智能体日志中重建目标树，让读者能从每个目标回溯到相关的原始操作 [[zhang2026tracemetis]]。DBCooker 通过依赖检查、交互式规划和渐进式调试，为数据库内核函数合成提供专用的编码智能体工作流 [[zhou2026dbcooker]]。
     model-training:
       code-completion:

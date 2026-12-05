@@ -32,6 +32,7 @@ authors:
   - name: Chao Peng
   - name: Coauthor
     url: https://example.org/
+author_note: "Translated from the [Chinese original](articles/field-notes_zh.html)."
 revisions:
   - date: 2026-12-06
     summary: Added a worked example.
@@ -41,6 +42,12 @@ Article text in Markdown.
 ```
 
 Use `type: news` for a long-form news story and `type: blog` for a blog post. List authors in byline order. Homepage URLs and the revision history are optional. The article language is `en` or `zh`. As on the homepage, you can use `[paper title](paper:bibkey)` to cite a paper.
+
+The Blogs navigation entry lists blog posts by creation date, newest first. Each post appears once per list. If a translation is missing, the list links to the available language.
+
+Each blog translation can include its own optional `author_note`. It appears as a short paragraph beneath the authors and above the divider. It accepts inline Markdown, with local link paths relative to the site root.
+
+Place article media in `static/articles/<slug>/` and reference it relative to the published article. For example, `![Goal tree](field-notes/tree.png)` embeds an image. A linked poster such as `[![Workbench demo](field-notes/demo.jpg)](field-notes/demo.mp4)` embeds an MP4 player with playback controls.
 
 ## GitHub Pages
 

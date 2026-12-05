@@ -13,6 +13,8 @@ const types = {
   '.svg': 'image/svg+xml',
   '.jpg': 'image/jpeg',
   '.png': 'image/png',
+  '.gif': 'image/gif',
+  '.mp4': 'video/mp4',
   '.woff2': 'font/woff2',
 };
 const server = createServer((request, response) => {
@@ -29,18 +31,39 @@ const server = createServer((request, response) => {
     site,
     '.' + pathname + (pathname.endsWith('/') ? 'index.html' : ''),
   );
-  const found = file.startsWith(site + path.sep) &&
-    statSync(file, { throwIfNoEntry: false })?.isFile();
+  const stat = file.startsWith(site + path.sep) && statSync(file, { throwIfNoEntry: false });
+  const found = stat && stat.isFile();
   const servedFile = found ? file : path.join(site, '404.html');
-  response.writeHead(found ? 200 : 404, {
+  let status = found ? 200 : 404;
+  let range;
+  const headers = {
     'content-type': types[path.extname(servedFile)] || 'application/octet-stream',
     'cache-control': 'no-cache',
-  });
+  };
+  if (found && path.extname(file) === '.mp4') {
+    headers['accept-ranges'] = 'bytes';
+    headers['content-length'] = stat.size;
+    const match = /^bytes=(\d*)-(\d*)$/.exec(request.headers.range ?? '');
+    if (match && (match[1] || match[2])) {
+      const start = match[1] ? Number(match[1]) : Math.max(0, stat.size - Number(match[2]));
+      const end = match[1] && match[2] ? Math.min(Number(match[2]), stat.size - 1) : stat.size - 1;
+      if (start > end) {
+        response.writeHead(416, { 'content-range': `bytes */${stat.size}` }).end();
+        return;
+      }
+      status = 206;
+      range = { start, end };
+      headers['content-range'] = `bytes ${start}-${end}/${stat.size}`;
+      headers['content-length'] = end - start + 1;
+    }
+  }
+  response.writeHead(status, headers);
   if (request.method === 'HEAD') response.end();
-  else
-    createReadStream(servedFile)
-      .on('error', () => response.destroy())
-      .pipe(response);
+  else {
+    const stream = createReadStream(servedFile, range);
+    response.on('close', () => stream.destroy());
+    stream.on('error', () => response.destroy()).pipe(response);
+  }
 });
 const port = Number(process.env.PORT || 4173);
 server.listen(port, '127.0.0.1', () =>

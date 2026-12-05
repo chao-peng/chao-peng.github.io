@@ -1,5 +1,6 @@
 - date: "2026-12-05"
   slug: "tracemetis"
+  article: tracemetis
   title_en: "We’re excited to open-source TraceMetis!"
   title_zh: "很高兴和大家分享，我们已开源 TraceMetis！"
   content_en: |
@@ -8,7 +9,7 @@
     它把智能体的运行日志整理成一棵目标树，让你看清智能体尝试了什么、哪些尝试失败了，还能点回原始记录查看细节。欢迎到[项目主页在线体验](https://tencent.github.io/TraceMetis/)。[开源代码](https://github.com/Tencent/TraceMetis) · [论文](paper:zhang2026tracemetis)
 
 - date: "2026-12-03"
-  title_en: "Invited to join the program committee of [ASE 2027](https://conf.researchr.org/home/ase-2027)"
+  title_en: "Invited to join the programme committee of [ASE 2027](https://conf.researchr.org/home/ase-2027)"
   title_zh: "受邀加入 [ASE 2027](https://conf.researchr.org/home/ase-2027) 程序委员会"
   content_en: ""
   content_zh: ""
@@ -20,13 +21,13 @@
   content_zh: ""
 
 - date: "2026-11-20"
-  title_en: "Invited to join the program committee of [ISSTA 2027](https://conf.researchr.org/home/issta-2027)"
+  title_en: "Invited to join the programme committee of [ISSTA 2027](https://conf.researchr.org/home/issta-2027)"
   title_zh: "受邀加入 [ISSTA 2027](https://conf.researchr.org/home/issta-2027) 程序委员会"
   content_en: ""
   content_zh: ""
 
 - date: "2026-11-19"
-  title_en: "Joined the program committee of [AGENT 2027](https://conf.researchr.org/committee/icse-2027/agent-2027-papers-program-committee)"
+  title_en: "Joined the programme committee of [AGENT 2027](https://conf.researchr.org/committee/icse-2027/agent-2027-papers-program-committee)"
   title_zh: "加入 [AGENT 2027](https://conf.researchr.org/committee/icse-2027/agent-2027-papers-program-committee) 程序委员会"
   content_en: ""
   content_zh: ""
@@ -38,7 +39,7 @@
   content_zh: ""
 
 - date: "2026-10-20"
-  title_en: "Joined the program committee of the [ICSE 2027 Industry Challenge Track](https://conf.researchr.org/committee/icse-2027/icse-2027-industry-challenge-program-committee)"
+  title_en: "Joined the programme committee of the [ICSE 2027 Industry Challenge Track](https://conf.researchr.org/committee/icse-2027/icse-2027-industry-challenge-program-committee)"
   title_zh: "加入 [ICSE 2027 Industry Challenge Track](https://conf.researchr.org/committee/icse-2027/icse-2027-industry-challenge-program-committee) 程序委员会"
   content_en: ""
   content_zh: ""
@@ -70,19 +71,19 @@
     * *[Scalable Supervision for Software Agents via Patch Reasoning](publication/arxiv25scalable/arxiv25scalable.pdf)*
 
 - date: "2026-08-27"
-  title_en: "Invited to serve as a Program Co-chair for [LLM4Code 2027](https://llm4code.github.io/), co-located with [ICSE 2027](https://conf.researchr.org/home/icse-2027)"
+  title_en: "Invited to serve as a Programme Co-chair for [LLM4Code 2027](https://llm4code.github.io/), co-located with [ICSE 2027](https://conf.researchr.org/home/icse-2027)"
   title_zh: "受邀担任与 [ICSE 2027](https://conf.researchr.org/home/icse-2027) 联合举办的 [LLM4Code 2027](https://llm4code.github.io/) 程序联合主席"
   content_en: ""
   content_zh: ""
 
 - date: "2026-08-12"
-  title_en: "Invited to join the program committee of the [FSE 2027 Industry Track](https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers)"
+  title_en: "Invited to join the programme committee of the [FSE 2027 Industry Track](https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers)"
   title_zh: "受邀加入 [FSE 2027 Industry Track](https://conf.researchr.org/track/fse-2027/fse-2027-industry-papers) 程序委员会"
   content_en: ""
   content_zh: ""
 
 - date: "2026-07-24"
-  title_en: "Invited to join the program committee of the [ISSRE 2026 Industry Track](https://cyprusconferences.org/issre2026/industry-track/)"
+  title_en: "Invited to join the programme committee of the [ISSRE 2026 Industry Track](https://cyprusconferences.org/issre2026/industry-track/)"
   title_zh: "受邀担任 [ISSRE 2026 Industry Track](https://cyprusconferences.org/issre2026/industry-track/) 审稿人"
   content_en: ""
   content_zh: ""
@@ -108,7 +109,7 @@
     我们的论文 *[GraphLocator: Graph-guided Causal Reasoning for Issue Localization](/publication/fse26a/fse26a.pdf)* 荣获 [FSE 2026](https://conf.researchr.org/home/fse-2026) ACM SIGSOFT 杰出论文奖。祝贺刘伟！
 
 - date: "2026-06-27"
-  title_en: "Invited to join the program committee of the [ACM AI Leadership Summit 2026 Papers Track](https://aisummit26.acm.org/authors/)"
+  title_en: "Invited to join the programme committee of the [ACM AI Leadership Summit 2026 Papers Track](https://aisummit26.acm.org/authors/)"
   title_zh: "受邀加入 [ACM AI Leadership Summit 2026 Papers Track](https://aisummit26.acm.org/authors/) 程序委员会"
   content_en: ""
   content_zh: ""
@@ -126,7 +127,7 @@
   content_zh: ""
 
 - date: "2026-05-02"
-  title_en: "Invited to join the program committee of [FSE 2027](https://conf.researchr.org/home/fse-2027). Please consider [submitting to us](https://conf.researchr.org/track/fse-2027/fse-2027-papers)"
+  title_en: "Invited to join the programme committee of [FSE 2027](https://conf.researchr.org/home/fse-2027). Please consider [submitting to us](https://conf.researchr.org/track/fse-2027/fse-2027-papers)"
   title_zh: "受邀加入 [FSE 2027](https://conf.researchr.org/home/fse-2027) 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/fse-2027/fse-2027-papers)"
   content_en: ""
   content_zh: ""
@@ -138,19 +139,19 @@
   content_zh: ""
 
 - date: "2026-02-25"
-  title_en: "Invited to join the program committee of [ICSE 2027](https://conf.researchr.org/home/icse-2027). Please consider [submitting to us](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)!"
+  title_en: "Invited to join the programme committee of [ICSE 2027](https://conf.researchr.org/home/icse-2027). Please consider [submitting to us](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)!"
   title_zh: "受邀加入 [ICSE 2027](https://conf.researchr.org/home/icse-2027) 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)！"
   content_en: ""
   content_zh: ""
 
 - date: "2026-01-29"
-  title_en: "Invited to join the program committee of the Industry Showcase Track of [ASE 2026](https://conf.researchr.org/home/ase-2026). Please consider [submitting to us](https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase)"
+  title_en: "Invited to join the programme committee of the Industry Showcase Track of [ASE 2026](https://conf.researchr.org/home/ase-2026). Please consider [submitting to us](https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase)"
   title_zh: "受邀加入 [ASE 2026](https://conf.researchr.org/home/ase-2026) Industry Showcase Track 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase)"
   content_en: ""
   content_zh: ""
 
 - date: "2026-01-05"
-  title_en: "Invited to join the program committee of [ICST 2026](https://conf.researchr.org/home/icst-2026). Please consider [submitting to us](https://conf.researchr.org/track/icst-2026/icst-2026-research)"
+  title_en: "Invited to join the programme committee of [ICST 2026](https://conf.researchr.org/home/icst-2026). Please consider [submitting to us](https://conf.researchr.org/track/icst-2026/icst-2026-research)"
   title_zh: "受邀加入 [ICST 2026](https://conf.researchr.org/home/icst-2026) 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/icst-2026/icst-2026-research)"
   content_en: ""
   content_zh: ""
@@ -174,7 +175,7 @@
     祝贺刘伟和元安！
 
 - date: "2025-12-18"
-  title_en: "Invited to join the program committee of [ASE 2026](https://conf.researchr.org/home/ase-2026). Please consider [submitting to us](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)!"
+  title_en: "Invited to join the programme committee of [ASE 2026](https://conf.researchr.org/home/ase-2026). Please consider [submitting to us](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)!"
   title_zh: "受邀加入[ASE 2026](https://conf.researchr.org/home/ase-2026)程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/ase-2026/ase-2026-research-track)！"
   content_en: ""
   content_zh: ""
@@ -188,19 +189,19 @@
     又一篇论文 *[Agent-Based Ensemble Reasoning for Repository-Level Issue Resolution](/publication/icse26d/icse26d.pdf)* 经大修后被[ICSE 2026](https://conf.researchr.org/home/icse-2026)录用。祝贺田朝！
 
 - date: "2025-11-19"
-  title_en: "Invited to join the program committee of the Industry Track of [ICSME 2026](https://conf.researchr.org/home/icsme-2026). Please consider [submitting to us](https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track)"
+  title_en: "Invited to join the programme committee of the Industry Track of [ICSME 2026](https://conf.researchr.org/home/icsme-2026). Please consider [submitting to us](https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track)"
   title_zh: "受邀加入 [ICSME 2026](https://conf.researchr.org/home/icsme-2026) Industry Track 程序委员会，请考虑[向我们投稿](https://conf.researchr.org/track/icsme-2026/icsme-2026-industry-track)"
   content_en: ""
   content_zh: ""
 
 - date: "2025-11-12"
-  title_en: "Invited to serve as the program co-chair for [AIware 2026](https://conf.researchr.org/track/aiware-2026/aiware-2026-papers). Please consider submitting to us."
+  title_en: "Invited to serve as the programme co-chair for [AIware 2026](https://conf.researchr.org/track/aiware-2026/aiware-2026-papers). Please consider submitting to us."
   title_zh: "受邀担任[AIware 2026](https://conf.researchr.org/track/aiware-2026/aiware-2026-papers)程序联合主席，请考虑向我们投稿。"
   content_en: ""
   content_zh: ""
 
 - date: "2025-11-05"
-  title_en: "Invited to join the program committee of [ISSTA 2026](https://conf.researchr.org/home/issta-2026)"
+  title_en: "Invited to join the programme committee of [ISSTA 2026](https://conf.researchr.org/home/issta-2026)"
   title_zh: "受邀加入[ISSTA 2026](https://conf.researchr.org/home/issta-2026)程序委员会"
   content_en: ""
   content_zh: ""
@@ -272,7 +273,7 @@
   content_zh: ""
 
 - date: "2025-06-18"
-  title_en: "Invited to join the program committee of [FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers)"
+  title_en: "Invited to join the programme committee of [FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers)"
   title_zh: "受邀加入[FSE 2026](https://conf.researchr.org/track/fse-2026/fse-2026-research-papers)程序委员会"
   content_en: ""
   content_zh: ""
@@ -316,7 +317,7 @@
     我们的论文 *[AEGIS: An Agent-based Framework for Bug Reproduction from Issue Descriptions](publication/fse25industry)* 被[FSE 2025工业界方向](https://conf.researchr.org/track/fse-2025/fse-2025-industry-papers)录用。祝贺Xinchen！
 
 - date: "2025-02-10"
-  title_en: "Invited to join the program committee of [ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers) (Research & Industry)"
+  title_en: "Invited to join the programme committee of [ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers) (Research & Industry)"
   title_zh: "受邀加入[ASE 2025](https://conf.researchr.org/track/ase-2025/ase-2025-papers)程序委员会（研究和工业界方向）"
   content_en: ""
   content_zh: ""
@@ -378,7 +379,7 @@
     我们的论文 *[Neat: Mobile App Layout Similarity Comparison based on Graph Convolutional Networks](publication/fse24)* 被[FSE 2024工业界方向](https://conf.researchr.org/track/fse-2024/fse-2024-industry)录用。
 
 - date: "2024-04-16"
-  title_en: "Invited to join the program committee of [FSE 2025](https://conf.researchr.org/track/fse-2025/fse-2025-research-papers)"
+  title_en: "Invited to join the programme committee of [FSE 2025](https://conf.researchr.org/track/fse-2025/fse-2025-research-papers)"
   title_zh: "受邀加入[FSE 2025](https://conf.researchr.org/track/fse-2025/fse-2025-research-papers)程序委员会"
   content_en: ""
   content_zh: ""

@@ -166,7 +166,7 @@ export function prepareNews(news, articles = new Map()) {
 const dates = Object.fromEntries(
   ['en', 'zh'].map((lang) => [
     lang,
-    new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'zh-CN', {
+    new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'zh-CN', {
       year: 'numeric',
       month: 'short',
       day: 'numeric',

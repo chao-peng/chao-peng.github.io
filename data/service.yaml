@@ -24,7 +24,7 @@ service_table:
         items:
           - name: "AIware 2027"
             url: "https://conf.researchr.org/home/aiware-2027"
-      - subrole: "Program Co-chair"
+      - subrole: "Programme Co-chair"
         subrole_zh: "程序委员会联合主席"
         items:
           - name: "AIware 2026"
