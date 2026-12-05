@@ -40,7 +40,7 @@
     other.hash = location.hash;
     language.href = other.href;
   }
-  if (!language.hasAttribute('data-skip-hash')) {
+  if (language && !language.hasAttribute('data-skip-hash')) {
     syncLanguageLink();
     window.addEventListener('hashchange', syncLanguageLink);
   }

@@ -549,7 +549,7 @@ h2 {
 .news-body p + p {
   margin-top: 8px;
 }
-.news-permalink,
+.news-read-more,
 .back-link,
 .text-link,
 .member-links a,
@@ -558,7 +558,7 @@ h2 {
   align-items: center;
   gap: 6px;
 }
-.news-permalink,
+.news-read-more,
 .text-link,
 .back-link,
 .member-links a,
@@ -566,8 +566,8 @@ h2 {
   font-size: 13px;
   font-weight: 600;
 }
-.news-permalink {
-  margin-top: 8px;
+.news-read-more {
+  margin-inline-start: 4px;
 }
 .pinned-badge,
 .venue-badge,

@@ -47,7 +47,7 @@ server.listen(port, '127.0.0.1', () =>
   console.log('Local preview: http://127.0.0.1:' + server.address().port + '/'),
 );
 let timer;
-for (const directory of ['data', 'static']) {
+for (const directory of ['data', 'static', 'articles']) {
   watch(path.join(root, directory), { recursive: true }, () => {
     clearTimeout(timer);
     timer = setTimeout(() => {

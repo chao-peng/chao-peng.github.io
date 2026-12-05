@@ -26,6 +26,7 @@
   }
 
   list.querySelectorAll('[data-news-expand]').forEach((button) => {
+    setExpanded(button, false);
     button.hidden = false;
   });
   list.addEventListener('click', (event) => {

@@ -17,12 +17,11 @@ import { isExternalPdf, registerPaperLinks } from './shared.mjs';
 import { citationLabels, parseBibliography, renderPublications } from './publications.mjs';
 import { renderResearch, validateResearch } from './research.mjs';
 import {
-  newsFile,
   prepareNews,
-  renderNewsArticle,
   renderTeam,
   validateTeam,
 } from './team-news.mjs';
+import { loadArticles, renderArticle } from './articles.mjs';
 import { renderHome } from './home.mjs';
 import { pageFile, renderPage } from './layout.mjs';
 import { renderPaperPopovers } from './paper-popovers.mjs';
@@ -42,7 +41,8 @@ export function build() {
   const team = data('team'),
     service = data('service'),
     descriptions = data('research-descriptions');
-  const news = prepareNews(data('news')),
+  const articles = loadArticles(path.join(root, 'articles'));
+  const news = prepareNews(data('news'), articles),
     papers = parseBibliography(read('data/publications.bib'));
   validateResearch(research, papers);
   validateTeam(team, papers, assets);
@@ -135,19 +135,18 @@ export function build() {
         ['interns', 'Research interns', '研究实习生'],
       ],
     );
-    for (const item of news.filter((item) => item.hasBody)) {
-      const title = (item['title_' + lang] || item['title_' + other])
-        .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-        .replace(/\*/g, '');
+    for (const versions of articles.values()) {
+      const article = versions[lang];
+      if (!article) continue;
       pages.set(
-        newsFile(item, lang),
+        article.file,
         renderPage({
           page: 'article',
-          title,
-          body: withPaperCards(renderNewsArticle(item, lang), { prefix: '../' }),
+          title: article.title,
+          body: withPaperCards(renderArticle(article), { prefix: '../' }),
           lang,
           profile,
-          alternate: path.basename(newsFile(item, other)),
+          alternate: versions[other] && path.basename(versions[other].file),
           prefix: '../',
         }),
       );
@@ -206,9 +205,11 @@ export function build() {
         ),
       );
     }
-    mkdirSync(path.join(bundle, 'news'));
-    for (const [file, html] of pages)
-      writeFileSync(path.join(bundle, file), html);
+    for (const [file, html] of pages) {
+      const target = path.join(bundle, file);
+      mkdirSync(path.dirname(target), { recursive: true });
+      writeFileSync(target, html);
+    }
     writeFileSync(path.join(bundle, '.nojekyll'), '');
     if (existsSync(output)) renameSync(output, previous);
     try {

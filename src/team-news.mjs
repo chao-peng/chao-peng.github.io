@@ -126,7 +126,7 @@ export function renderTeam(team, papers, lang, assetRoot, labels = citationLabel
     .join('')}`;
 }
 
-export function prepareNews(news) {
+export function prepareNews(news, articles = new Map()) {
   const used = new Set();
   return news
     .map((item) => {
@@ -145,10 +145,14 @@ export function prepareNews(news) {
       for (let suffix = 2; used.has(slug); suffix += 1)
         slug = `${date}-${suffix}`;
       used.add(slug);
+      const articleVersions = articles.get(item.article);
+      if (item.article !== undefined && !articleVersions)
+        throw new Error(`Unknown article "${item.article}" for news item "${slug}"`);
       return {
         ...item,
         date,
         slug,
+        articleVersions,
         hasBody: Boolean(item.content_en?.trim() || item.content_zh?.trim()),
       };
     })
@@ -157,10 +161,6 @@ export function prepareNews(news) {
         Number(Boolean(b.pinned)) - Number(Boolean(a.pinned)) ||
         b.date.localeCompare(a.date),
     );
-}
-
-export function newsFile(item, lang) {
-  return `news/${item.slug}${lang === 'zh' ? '_zh' : ''}.html`;
 }
 
 const dates = Object.fromEntries(
@@ -185,15 +185,17 @@ function newsItem(item, lang) {
   const title = field(item, 'title', lang);
   const content = field(item, 'content', lang);
   const control = `news-content-${item.slug}`;
-  const details = en ? 'Read announcement' : '阅读完整动态';
-  const permalink = `<a class="news-permalink" aria-describedby="news-title-${item.slug}" href="${esc(newsFile(item, lang))}">${details} ${icon('arrow-up-right', 14)}</a>`;
+  const versions = item.articleVersions;
+  const article = versions && (versions[lang] ?? versions.en ?? versions.zh);
+  const readMore = article ? `<a class="news-read-more" href="${esc(article.file)}" hreflang="${article.lang}" target="_blank" rel="noopener noreferrer" aria-describedby="news-title-${item.slug}">${en ? 'Read more' : '阅读全文'} ${icon('arrow-up-right', 14)}</a>` : '';
   return `<li class="news-item">${newsDate(item, lang)}
     <div class="news-copy">
       <div class="news-title">
         ${item.pinned ? `<span class="pinned-badge">${en ? 'Pinned' : '置顶'}</span> ` : ''}<span id="news-title-${item.slug}">${inline(title, options)}</span>
-        ${item.hasBody ? `<button class="news-expand" type="button" data-news-expand aria-expanded="false" aria-controls="${control}" aria-describedby="news-title-${item.slug}" aria-label="${en ? 'Show details' : '展开详情'}" title="${en ? 'Show details' : '展开详情'}" hidden>${icon('chevron-down', 16)}</button><noscript>${permalink}</noscript>` : ''}
+        ${item.hasBody ? `<button class="news-expand" type="button" data-news-expand aria-expanded="false" aria-controls="${control}" aria-describedby="news-title-${item.slug}" aria-label="${en ? 'Show details' : '展开详情'}" title="${en ? 'Show details' : '展开详情'}" hidden>${icon('chevron-down', 16)}</button>` : ''}
+        ${readMore}
       </div>
-      ${item.hasBody ? `<div class="news-body" id="${control}" hidden>${markdown(content, options)}${permalink}</div>` : ''}
+      ${item.hasBody ? `<div class="news-body" id="${control}">${markdown(content, options)}</div>` : ''}
     </div>
   </li>`;
 }
@@ -212,14 +214,4 @@ export function renderNewsFeed(items, lang) {
     <header class="news-header"><div class="section-heading">${icon('broadcast', 23)}<h2 id="news-heading">${en ? 'News &amp; updates' : '动态与消息'}</h2></div>${pager}</header>
     <ol class="news-list" id="news-items">${items.map((item) => newsItem(item, lang)).join('')}</ol>
   </section>`;
-}
-
-export function renderNewsArticle(item, lang) {
-  const en = lang === 'en';
-  const options = { prefix: '../', citationLang: lang };
-  return `<article class="news-article">
-    <a class="back-link" href="../index${en ? '' : '_zh'}.html#news">${icon('arrow-left', 16)} ${en ? 'Back to news' : '返回首页动态'}</a>
-    <header>${newsDate(item, lang)}<h1>${inline(field(item, 'title', lang), options)}</h1></header>
-    <div class="article-body">${markdown(field(item, 'content', lang), options)}</div>
-  </article>`;
 }

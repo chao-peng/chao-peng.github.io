@@ -5,9 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { registerPaperLinks } from '../src/shared.mjs';
 import {
-  newsFile,
   prepareNews,
-  renderNewsArticle,
   renderNewsFeed,
   renderTeam,
   validateTeam,
@@ -42,26 +40,19 @@ test('pinned items precede chronological updates and count toward the ten-item p
   );
 });
 
-test('two extended announcements on one date get distinct bilingual routes and usable return links', () => {
-  const [first, second] = prepareNews([
-    { date: '2026-04-01', content_en: 'First announcement' },
+test('short updates expand inline and same-day items have distinct controls', () => {
+  const items = prepareNews([
+    { date: '2026-04-01', content_en: 'First update' },
     { date: '2026-04-01', content_zh: '第二条动态' },
   ]);
-  assert.ok(first.hasBody && second.hasBody);
-  assert.deepEqual(
-    [newsFile(first, 'en'), newsFile(second, 'en')],
-    ['news/2026-04-01.html', 'news/2026-04-01-2.html'],
-  );
-  assert.deepEqual(
-    [newsFile(first, 'zh'), newsFile(second, 'zh')],
-    ['news/2026-04-01_zh.html', 'news/2026-04-01-2_zh.html'],
-  );
-  assert.match(renderNewsArticle(first, 'en'), /href="\.\.\/index\.html#news"/);
-  assert.match(
-    renderNewsArticle(second, 'zh'),
-    /href="\.\.\/index_zh\.html#news"/,
-  );
-  assert.match(renderNewsArticle(first, 'zh'), /First announcement/);
+  for (const lang of ['en', 'zh']) {
+    const feed = renderNewsFeed(items, lang);
+    assert.match(feed, /aria-controls="news-content-2026-04-01"/);
+    assert.match(feed, /aria-controls="news-content-2026-04-01-2"/);
+    assert.match(feed, /First update/);
+    assert.match(feed, /第二条动态/);
+    assert.doesNotMatch(feed, /href="(?:news|articles)\//);
+  }
 });
 
 test('news paper titles open the matching citation while venue and PDF actions remain ordinary links', (t) => {
@@ -71,15 +62,11 @@ test('news paper titles open the matching citation while venue and PDF actions r
   const content = '*[Full title](/publication/sample/)* [[PDF]](publication/Sample/paper.pdf)';
   const [item] = prepareNews([{ date: '2026-04-01', title_en: title, content_en: content }]);
   for (const lang of ['en', 'zh']) {
-    for (const [html, prefix] of [
-      [renderNewsFeed([item], lang), ''],
-      [renderNewsArticle(item, lang), '../'],
-    ]) {
-      assert.equal(html.match(/data-citation="sample"/g)?.length, 2);
-      assert.ok(html.includes(`href="${prefix}publications${lang === 'zh' ? '_zh' : ''}.html#sample"`));
-      assert.ok(html.includes('<a href="https://example.org/venue">Conference</a>'));
-      assert.ok(html.includes(`<a href="${prefix}publication/Sample/paper.pdf">[PDF]</a>`));
-    }
+    const html = renderNewsFeed([item], lang);
+    assert.equal(html.match(/data-citation="sample"/g)?.length, 2);
+    assert.ok(html.includes(`href="publications${lang === 'zh' ? '_zh' : ''}.html#sample"`));
+    assert.ok(html.includes('<a href="https://example.org/venue">Conference</a>'));
+    assert.ok(html.includes('<a href="publication/Sample/paper.pdf">[PDF]</a>'));
   }
 });
 

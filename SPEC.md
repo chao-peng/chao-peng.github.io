@@ -48,9 +48,9 @@ The Academic Personal Homepage is a data-driven static site generator that build
 ⚬ Member Profiles: Displays each member's photo (with an automatic fallback to a default avatar), name, job title, affiliation, education history, optional personal homepage link, and obfuscated email.
 ⚬ Linked Publication Tags: Selecting a co-authored paper’s venue tag opens the same paper detail card used in Research Overview, news and featured publications. The card includes the paper’s PDF link when available.
 
-3.5 News Detail Pages
+3.5 Long-form Articles
 
-⚬ Standalone Articles: Automatically generates dedicated pages for news items that include extended Markdown content, displaying the title, date, rendered body, and a navigation link back to the homepage.
+⚬ Standalone Articles: Publishes Markdown news stories and blog posts from `articles/` at `/articles/<slug>.html` or `/articles/<slug>_zh.html`. Pages include the article type, creation date, author byline with optional homepage links, and optional revision history. A related homepage update links directly to the article in a new tab. Short updates expand inline.
 
 4. Non-Functional Requirements
 

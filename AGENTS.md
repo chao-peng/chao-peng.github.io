@@ -1,5 +1,9 @@
 # Updating the academic homepage
 
+## News and articles
+
+Keep short updates in `data/news.yaml`. Put long-form news and blog posts in `articles/` with the Markdown front matter described in the README. To link a homepage update to a published article, set its `article` field to the article’s slug.
+
 ## Academic service
 
 Record an accepted role in the matching committee or track in `data/service.yaml`. Add a dated English and Chinese announcement in `data/news.yaml`. If the invitation already has a news entry, keep it and add the accepted role to Service. For recurring roles, append the new year to the existing conference entry.

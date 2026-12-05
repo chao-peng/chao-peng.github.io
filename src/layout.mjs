@@ -66,14 +66,14 @@ export function renderPage({
   <title>${esc(siteTitle)}</title><meta name="description" content="${esc(home ? profile['summary_' + lang] : siteTitle)}">
   ${page === '404' ? '<meta name="robots" content="noindex">' : ''}
   <meta name="theme-color" content="#faf9f6"><link rel="icon" type="image/svg+xml" href="${logo}">
-  <link rel="alternate" hreflang="${label('zh-CN', 'en')}" href="${esc(alternate)}">
+  ${alternate ? `<link rel="alternate" hreflang="${label('zh-CN', 'en')}" href="${esc(alternate)}">` : ''}
   <link rel="stylesheet" href="${prefix}assets/site.css"><script src="${prefix}assets/site.js" defer></script>
   ${[...pageScripts].map((script) => `<script src="${prefix}assets/${script}-client.js" defer></script>`).join('')}
   </head><body id="top" class="${home ? 'home' : 'interior'}">
   <a class="skip-link" href="#main">${label('Skip to content', '跳至正文')}</a>
   <header class="site-header"><div class="wrap nav-inner"><a class="brand" href="${local('index')}" aria-label="${esc(name)} · ${label('Home', '首页')}"><img class="monogram" src="${logo}" alt="" width="34" height="34"><span>${esc(name)}</span></a>
   <nav class="main-nav" id="main-nav" aria-label="${label('Main navigation', '主导航')}">${nav}</nav>
-  <div class="nav-tools"><a class="lang-switch" href="${esc(alternate)}" hreflang="${label('zh-CN', 'en')}" lang="${label('zh-CN', 'en')}"${page === '404' ? ' data-skip-hash' : ''}>${icon('language', 16)}${label('中文', 'English')}</a>
+  <div class="nav-tools">${alternate ? `<a class="lang-switch" href="${esc(alternate)}" hreflang="${label('zh-CN', 'en')}" lang="${label('zh-CN', 'en')}"${page === '404' ? ' data-skip-hash' : ''}>${icon('language', 16)}${label('中文', 'English')}</a>` : ''}
   <button class="menu-toggle" type="button" aria-label="${label('Menu', '菜单')}" aria-controls="main-nav" aria-expanded="false">${icon('menu', 22)}</button></div></div></header>
   <main id="main" class="${home ? '' : 'wrap inner-content'}">${body}</main>${sectionNav(home ? homeSections : sections, lang)}
   <footer><div class="wrap footer-inner"><span>© ${new Date().getUTCFullYear()} ${esc(name)}</span>
