@@ -61,6 +61,8 @@ service_table:
         years:
           - year: 2026
             url: "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers"
+          - year: 2027
+            url: "https://conf.researchr.org/home/issta-2027"
       - name: "LLM4Code"
         url: "https://llm4code.github.io/"
         years:
@@ -89,6 +91,8 @@ service_table:
             url: "https://conf.researchr.org/track/ase-2025/ase-2025-papers"
           - year: 2026
             url: "https://conf.researchr.org/track/ase-2026/ase-2026-research-track"
+          - year: 2027
+            url: "https://conf.researchr.org/home/ase-2027"
       - name: "A-Mobile"
         url: "https://a-mobile.github.io/"
         years:
