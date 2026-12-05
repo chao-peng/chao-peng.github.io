@@ -55,3 +55,4 @@ li2027memory: 在 SWE-bench Pro 的 11 个代码仓库、731 个问题上，复�
 zhang2026when: EffiRAG 利用图结构定位相关段落，再依据原文回答跨文档问题。研究在四个领域比较了检索增强生成系统的回答质量和成本。
 peng2017fenics: 分析 FEniCS 的性能，并将用于电子结构计算的 miniDFT 移植到 GPU 集群。
 peng2021automated: 通过评估测试有效性和有针对性地生成测试用例，改进 GPU 内核的自动化测试。
+zhang2026tracemetis: TraceMetis 按目标整理智能体日志中的操作，让读者看清智能体为实现某个目标做过哪些尝试、何时改变了方法，并能回到原始记录查看细节。

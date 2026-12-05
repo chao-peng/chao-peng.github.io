@@ -1,3 +1,12 @@
+- date: "2026-12-05"
+  slug: "tracemetis"
+  title_en: "We’re excited to open-source TraceMetis!"
+  title_zh: "很高兴和大家分享，我们已开源 TraceMetis！"
+  content_en: |
+    It turns an agent’s logs into a goal tree so you can see what the agent tried, where it failed, and click through to the original actions. [Try it online on the project page](https://tencent.github.io/TraceMetis/). [Code](https://github.com/Tencent/TraceMetis) · [Paper](paper:zhang2026tracemetis)
+  content_zh: |
+    它把智能体的运行日志整理成一棵目标树，让你看清智能体尝试了什么、哪些尝试失败了，还能点回原始记录查看细节。欢迎到[项目主页在线体验](https://tencent.github.io/TraceMetis/)。[开源代码](https://github.com/Tencent/TraceMetis) · [论文](paper:zhang2026tracemetis)
+
 - date: "2026-12-03"
   title_en: "Invited to join the program committee of [ASE 2027](https://conf.researchr.org/home/ase-2027)"
   title_zh: "受邀加入 [ASE 2027](https://conf.researchr.org/home/ase-2027) 程序委员会"

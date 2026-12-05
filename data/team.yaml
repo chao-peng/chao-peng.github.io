@@ -13,6 +13,7 @@ full_time_researchers:
     photo: "images/team/pengfei-gao.jpg"
     homepage: "https://cumt-gpf.github.io/"
     publications:
+      - li2027memory
       - wu2025repomastereval
       - liu2024marscode
       - meng2026empirical
@@ -102,6 +103,7 @@ research_interns:
     photo: "images/team/yuanan-xiao.png"
     homepage: "https://research.xmcp.ltd/"
     publications:
+      - li2027memory
       - gao2025trae
       - xiao2026improving
 

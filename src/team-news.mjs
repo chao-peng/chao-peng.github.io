@@ -44,9 +44,12 @@ export function validateTeam(team, papers, assetRoot) {
           throw new Error(
             `${member.name_en}: unknown publication "${paperKey}" in team.yaml`,
           );
-        if (!isExternalPdf(paper.pdf) && !existingFile(assetRoot, paper.pdf)) {
+        if (!paper.pdf && !paper.url) {
+          throw new Error(`${member.name_en}: missing PDF or paper URL for "${paperKey}"`);
+        }
+        if (paper.pdf && !isExternalPdf(paper.pdf) && !existingFile(assetRoot, paper.pdf)) {
           throw new Error(
-            `${member.name_en}: missing PDF for "${paperKey}" (${paper.pdf || 'no path in bibliography'})`,
+            `${member.name_en}: missing PDF for "${paperKey}" (${paper.pdf})`,
           );
         }
         checked.add(paperKey);

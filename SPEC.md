@@ -11,7 +11,7 @@ The Academic Personal Homepage is a data-driven static site generator that build
 
 ⚬ Data-Driven Static Generation: Compiles structured content (Markdown, metadata, and BibTeX records) into a self-contained static site deployable to any static hosting service.
 ⚬ Bilingual Support (i18n): Generates parallel English and Chinese versions of every page at build time, paired with a navigation toggle to switch languages seamlessly.
-⚬ Build-Time Integrity Validation: Verifies during compilation that all non-excluded papers are categorized exactly once in the research overview and that all team member publication tags reference valid bibliography entries with existing PDFs.
+⚬ Build-Time Integrity Validation: Verifies during compilation that all non-excluded papers are categorized exactly once in the research overview and that all team member publication tags reference valid bibliography entries and that any local PDFs they list exist.
 ⚬ Responsive Layout: Adapts across desktop, tablet, and mobile viewports, featuring a sticky glassmorphism navigation bar, a desktop floating section navigator, and a collapsible mobile menu.
 ⚬ Email Obfuscation: Protects researcher and team member email addresses from spam harvesters by storing them in an obfuscated format and decoding them client-side into clickable mailto: links on page load.
 ⚬ Smooth Navigation: Provides animated scrolling to page sections and dynamically highlights the active navigation link based on scroll position.
@@ -46,7 +46,7 @@ The Academic Personal Homepage is a data-driven static site generator that build
 
 ⚬ Member Categorization: Introduces the research group in both languages and organizes members into Full-time Researchers and Research Interns.
 ⚬ Member Profiles: Displays each member's photo (with an automatic fallback to a default avatar), name, job title, affiliation, education history, optional personal homepage link, and obfuscated email.
-⚬ Linked Publication Tags: Selecting a co-authored paper’s venue tag opens the same paper detail card used in Research Overview, news and featured publications. The card includes a PDF link.
+⚬ Linked Publication Tags: Selecting a co-authored paper’s venue tag opens the same paper detail card used in Research Overview, news and featured publications. The card includes the paper’s PDF link when available.
 
 3.5 News Detail Pages
 

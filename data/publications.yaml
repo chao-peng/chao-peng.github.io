@@ -1,6 +1,9 @@
 featured:
   - area: LLM4SE
     publications:
+      - bibkey: zhang2026tracemetis
+        introduction_en: "Turns agent logs into goal trees that readers can explore down to the original actions."
+        introduction_zh: "把智能体日志整理成目标树，读者可以从每个目标回溯到具体操作。"
       - bibkey: liu2026graphlocator
         introduction_en: "Graph-guided causal reasoning for issue localization."
         introduction_zh: "利用图引导的因果推理定位问题根因及其涉及的代码。"

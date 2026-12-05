@@ -128,6 +128,12 @@ test('team validation reports the member and paper when a bibliography key or lo
     () => validateTeam(team, papers, assetRoot),
     /A\. Researcher: missing PDF for "sample"/,
   );
+  assert.throws(
+    () => validateTeam(team, [{ key: 'sample' }], assetRoot),
+    /missing PDF or paper URL for "sample"/,
+  );
+  const paperWithLandingPage = { key: 'sample', url: 'https://journal.example/paper' };
+  assert.doesNotThrow(() => validateTeam(team, [paperWithLandingPage], assetRoot));
   writeFileSync(join(assetRoot, 'paper.pdf'), '%PDF-1.4\n');
   assert.doesNotThrow(() => validateTeam(team, papers, assetRoot));
   papers[0].pdf = 'https://journal.example/paper.pdf';
