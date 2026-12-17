@@ -44,9 +44,9 @@ The Academic Personal Homepage is a data-driven static site generator that build
 
 3.4 Team Page
 
-⚬ Member Categorization: Introduces the research group in both languages and organizes members into Full-time Researchers and Research Interns.
-⚬ Member Profiles: Displays each member's photo (with an automatic fallback to a default avatar), name, job title, affiliation, education history, optional personal homepage link, and obfuscated email.
-⚬ Linked Publication Tags: Selecting a co-authored paper’s venue tag opens the same paper detail card used in Research Overview, news and featured publications. The card includes the paper’s PDF link when available.
+⚬ Member groups — Both language versions introduce the lab and link to the Full-time Researchers and Research Interns sections.
+⚬ Member profiles — Each row shows a portrait or initials, name, current role and affiliation, education, optional homepage and obfuscated email. An optional bilingual description summarises the member’s work at the lab.
+⚬ Joint papers — Each profile lists all papers by year. Profiles with one or two papers show full titles. Longer lists pair localised short names with venues in two columns, switching to one column on narrow screens. Each short name is shared across profiles by bibliography key. Selecting a paper opens its original title, details and available links, including the PDF.
 
 3.5 Long-form Articles
 

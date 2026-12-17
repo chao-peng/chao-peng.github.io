@@ -1,6 +1,8 @@
 intro_en: "I am fortunate to have founded the ByteDance Software Engineering Lab and to have worked with the following talented researchers."
 intro_zh: "我很荣幸创立了字节跳动软件工程实验室，并与以下优秀的研究员共事。"
 
+# Optional work_en and work_zh describe the member’s work at the lab.
+# Use inline Markdown for project links or [paper title](paper:bibkey).
 full_time_researchers:
   - name_en: "Pengfei Gao"
     name_zh: "高鹏飞"
@@ -10,6 +12,8 @@ full_time_researchers:
     affiliation_zh: "微软 DKI 研究组"
     education_en: "ShanghaiTech University (PhD)"
     education_zh: "上海科技大学（博士）"
+    work_en: ""
+    work_zh: ""
     photo: "images/team/pengfei-gao.jpg"
     homepage: "https://cumt-gpf.github.io/"
     publications:
@@ -42,6 +46,8 @@ full_time_researchers:
     affiliation_zh: "MiniMax"
     education_en: "Beihang University (PhD)"
     education_zh: "北京航空航天大学（博士）"
+    work_en: ""
+    work_zh: ""
     photo: "images/team/xiangxin-meng.jpg"
     homepage: "https://mxx1219.github.io/"
     publications:
@@ -61,6 +67,8 @@ full_time_researchers:
     affiliation_zh: ""
     education_en: "ShanghaiTech University (MEng)"
     education_zh: "上海科技大学（硕士）"
+    work_en: ""
+    work_zh: ""
     homepage: "https://spinpx.com/"
     publications: []
 
@@ -72,6 +80,8 @@ full_time_researchers:
     affiliation_zh: "腾讯混元"
     education_en: "Brown University (MSc)"
     education_zh: "布朗大学（硕士）"
+    work_en: ""
+    work_zh: ""
     homepage: ""
     publications:
       - tao2024neat
@@ -89,6 +99,8 @@ research_interns:
     affiliation_zh: "香港大学"
     education_en: "The University of Hong Kong (BSc)"
     education_zh: "香港大学（本科）"
+    work_en: ""
+    work_zh: ""
     homepage: ""
     publications: []
 
@@ -100,7 +112,10 @@ research_interns:
     affiliation_zh: "北京大学"
     education_en: "Peking University (PhD Student)"
     education_zh: "北京大学（博士生）"
-    photo: "images/team/yuanan-xiao.png"
+    work_en: ""
+    work_zh: ""
+    # images/team/yuanan-xiao.png is a generic silhouette. Use initials until a portrait is available.
+    photo: ""
     homepage: "https://research.xmcp.ltd/"
     publications:
       - li2027memory
@@ -115,6 +130,8 @@ research_interns:
     affiliation_zh: "天津大学"
     education_en: "Tianjin University (PhD Student)"
     education_zh: "天津大学（博士生）"
+    work_en: ""
+    work_zh: ""
     photo: "images/team/zhao-tian.jpg"
     homepage: "https://tianzhaotju.github.io/"
     publications:
@@ -129,6 +146,8 @@ research_interns:
     affiliation_zh: "MiniMax"
     education_en: "Peking University (PhD)"
     education_zh: "北京大学（博士）"
+    work_en: ""
+    work_zh: ""
     homepage: ""
     publications:
       - liu2026graphlocator
@@ -141,6 +160,8 @@ research_interns:
     affiliation_zh: "腾讯混元"
     education_en: "The Chinese University of Hong Kong, Shenzhen (PhD)"
     education_zh: "香港中文大学（深圳）（博士）"
+    work_en: ""
+    work_zh: ""
     photo: "images/team/junjielong-xu.jpg"
     homepage: "https://siyuexi.github.io/"
     publications:
@@ -155,6 +176,8 @@ research_interns:
     affiliation_zh: "腾讯混元"
     education_en: "Peking University (PhD)"
     education_zh: "北京大学（博士）"
+    work_en: ""
+    work_zh: ""
     photo: ""
     homepage: "https://mizersy.github.io/"
     publications:
@@ -170,6 +193,8 @@ research_interns:
     affiliation_zh: "浙江大学"
     education_en: "Zhejiang University (PhD Student)"
     education_zh: "浙江大学（博士生）"
+    work_en: ""
+    work_zh: ""
     photo: ""
     homepage: "https://zjulgc.github.io/"
     publications: []
@@ -182,6 +207,8 @@ research_interns:
     affiliation_zh: "腾讯微信事业群"
     education_en: "Harbin Institute of Technology, Shenzhen (MSc Student)"
     education_zh: "哈尔滨工业大学（深圳）（硕士生）"
+    work_en: ""
+    work_zh: ""
     photo: "images/team/ruida-hu.jpg"
     homepage: "https://kinesiatricssxilm14.github.io/"
     publications:
@@ -204,6 +231,8 @@ research_interns:
     affiliation_zh: "字节跳动"
     education_en: "Harbin Institute of Technology, Shenzhen (MEng Student)"
     education_zh: "哈尔滨工业大学（深圳）（硕士生）"
+    work_en: ""
+    work_zh: ""
     photo: ""
     homepage: "https://eshe0922.github.io/"
     publications:
@@ -226,6 +255,8 @@ research_interns:
     affiliation_zh: "帝国理工学院"
     education_en: "Imperial College London (MSc)"
     education_zh: "帝国理工学院（硕士）"
+    work_en: ""
+    work_zh: ""
     homepage: ""
     publications:
       - wu2025repomastereval
@@ -238,6 +269,8 @@ research_interns:
     affiliation_zh: "华中科技大学"
     education_en: "Huazhong University of Science and Technology (PhD Student)"
     education_zh: "华中科技大学（博士生）"
+    work_en: ""
+    work_zh: ""
     homepage: ""
     publications:
       - jiang2023effective
@@ -250,6 +283,8 @@ research_interns:
     affiliation_zh: "华东师范大学、上海创智学院"
     education_en: "East China Normal University (PhD Student)"
     education_zh: "华东师范大学（博士生）"
+    work_en: ""
+    work_zh: ""
     photo: ""
     homepage: "https://mengqianx.github.io/"
     publications:
@@ -261,5 +296,36 @@ research_interns:
     affiliation_zh: "MiniMax"
     education_en: "Huazhong University of Science and Technology (MEng)"
     education_zh: "华中科技大学（硕士）"
+    work_en: ""
+    work_zh: ""
     homepage: ""
     publications: []
+
+# Shared across members. Use a project name or a short description of the topic.
+paper_short_names:
+  li2027memory: { en: "Agent memory", zh: "智能体记忆复用" }
+  gao2026more: { en: "Turn control", zh: "轮次控制" }
+  ma2026tool: { en: "Issue localisation", zh: "工具交互式问题定位" }
+  meng2026empirical: { en: "Bug-fixing agents", zh: "缺陷修复智能体评测" }
+  tian2026agent: { en: "Ensemble reasoning", zh: "集成推理" }
+  hu2025benchmarking: { en: "Code review", zh: "代码审查评测" }
+  liu2026graphlocator: { en: "GraphLocator", zh: "GraphLocator" }
+  xiao2026improving: { en: "Trajectory reduction", zh: "轨迹精简" }
+  sun2025bridging: { en: "Steerable completion", zh: "指令引导的代码补全" }
+  xu2025scalable: { en: "Patch reasoning", zh: "补丁推理" }
+  hu2026evaluating: { en: "CLI-Tool-Bench", zh: "CLI-Tool-Bench" }
+  wang2026evaluating: { en: "Repository documentation", zh: "仓库文档评测" }
+  wang2025aegis: { en: "AEGIS", zh: "AEGIS" }
+  wang2025agent: { en: "Code generation evaluation", zh: "代码生成评测" }
+  wu2025repomastereval: { en: "RepoMasterEval", zh: "RepoMasterEval" }
+  ma2025sorft: { en: "SoRFT", zh: "SoRFT" }
+  hu2025reporun: { en: "Repo2Run", zh: "Repo2Run" }
+  hu2024coderepoqa: { en: "CodeRepoQA", zh: "CodeRepoQA" }
+  yang2025code: { en: "Code intelligence survey", zh: "代码智能综述" }
+  gao2025trae: { en: "Trae Agent", zh: "Trae Agent" }
+  chen2025coreqa: { en: "CoReQA", zh: "CoReQA" }
+  tao2024neat: { en: "Neat", zh: "Neat" }
+  peng2024reposim: { en: "RepoSim", zh: "RepoSim" }
+  liu2024marscode: { en: "MarsCode Agent", zh: "MarsCode Agent" }
+  hu2024real: { en: "Issue-solving benchmark", zh: "细粒度问题解决评测" }
+  jiang2023effective: { en: "Go concurrency testing", zh: "Go 并发测试" }

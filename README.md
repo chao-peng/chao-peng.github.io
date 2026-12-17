@@ -17,6 +17,26 @@ Use Node.js 24. Run `npm ci` once, then `npm run dev` to build and preview the s
 - Add announcements to `data/news.yaml` with an ISO date, bilingual titles, and optional Markdown bodies. Link a paper by its bibliography key, for example `[TerminalWorld](paper:chu2026terminalworld)`, to show its detail card. Set `pinned: true` to keep an announcement first. The optional body expands on the homepage. Set `article: field-notes` to show a separate Read more link beside the title.
 - Edit `data/service.yaml` for committee, reviewing, and organising roles.
 
+## Describing a team member’s work
+
+In `data/team.yaml`, use `job_title_*` and `affiliation_*` for the member’s current position. The optional `work_en` and `work_zh` fields describe what they did at the lab. This example shows both fields for a fictional member.
+
+```yaml
+    work_en: "Built a tool that replays user interactions to reproduce app crashes."
+    work_zh: "开发了一个重放用户操作的工具，用于复现应用崩溃。"
+```
+
+The description appears before the member’s papers. Leave both fields empty to omit it. If you fill in only one, both pages show the available text. Inline Markdown supports project links and citations such as `[paper title](paper:bibkey)`.
+
+The directory lists every entry in `publications` by year, newest first. Profiles with one or two papers show full titles. Longer lists show project names or short topic descriptions alongside the venue. Set these once per bibliography key under `paper_short_names` in `data/team.yaml`.
+
+```yaml
+paper_short_names:
+  ma2026tool: { en: "Issue localisation", zh: "工具交互式问题定位" }
+```
+
+If a short name is missing for a language, that page shows the full title. Selecting a paper opens its details with the original title and available resources.
+
 ## Writing a long-form article
 
 Place each language version in `articles/` as a Markdown file, for example `field-notes.md` and `field-notes_zh.md`. Give translations the same lowercase, hyphen-separated slug. English publishes at `/articles/field-notes.html` and Chinese at `/articles/field-notes_zh.html`. A news item linking to a single-language article opens the available version from either homepage.

@@ -130,7 +130,7 @@ export function build() {
       'team',
       en ? 'Team' : '研究团队',
       withPaperCards(renderTeam(team, papers, lang, assets, teamLabels), { labels: teamLabels }),
-      ['team'],
+      [],
       [
         ['full-time', 'Full-time researchers', '全职研究员'],
         ['interns', 'Research interns', '研究实习生'],
@@ -170,7 +170,6 @@ export function build() {
       'site.css',
       'site.js',
       'news-client.js',
-      'team-client.js',
       'paper-popovers-client.js',
       'publications-client.js',
       'favicon.svg',
