@@ -1,3 +1,21 @@
+- date: "2026-12-19"
+  title_en: "Three of our papers were accepted to the [ICSE 2027 Research Track](https://conf.researchr.org/track/icse-2027/icse-2027-research-track)"
+  title_zh: "我们的三篇论文获 [ICSE 2027](https://conf.researchr.org/track/icse-2027/icse-2027-research-track) 录用"
+  content_en: |
+    * *[Can LLMs Test Terminal User Interfaces?](paper:peng2026tui)*\
+      Across 197 terminal applications, random testing found more crashes in the same amount of time, while LLM-guided testing found more crashes per interaction.
+    * *[How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](paper:lyu2026practitioners)*\
+      Through 20 interviews and 80 survey responses, we found that teams increasingly set evaluation criteria early and use the results to guide agent development.
+    * *[AutoRefactor: Towards Reliable Code Refactoring via Historical Refactoring Replay and Sketch-Driven Navigation](paper:wu2027autorefactor)*\
+      Using past refactorings to generate executable plans, AutoRefactor achieved a 90.6% end-to-end success rate on 691 code smells across 12 Java projects.
+  content_zh: |
+    * *[Can LLMs Test Terminal User Interfaces?](paper:peng2026tui)*\
+      在 197 个终端应用的测试中，随机测试在相同时间内发现了更多崩溃，而大语言模型引导的测试每触发一次崩溃所需的平均交互次数更少。
+    * *[How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study](paper:lyu2026practitioners)*\
+      通过访谈 20 位从业者并分析 80 份问卷，我们发现团队越来越倾向于在开发早期就明确评测标准，并用评测结果指导智能体迭代。
+    * *[AutoRefactor: Towards Reliable Code Refactoring via Historical Refactoring Replay and Sketch-Driven Navigation](paper:wu2027autorefactor)*\
+      AutoRefactor 借鉴历史重构记录生成可执行的重构方案，在 12 个 Java 项目的 691 个代码异味实例上取得了 90.6% 的端到端重构成功率。
+
 - date: "2026-12-17"
   title_en: "Our paper [SetupX](paper:zhou2026setupx) was accepted at [ICLR 2027](https://iclr.cc/Conferences/2027)"
   title_zh: "我们的论文 [SetupX](paper:zhou2026setupx) 获 [ICLR 2027](https://iclr.cc/Conferences/2027) 录用"

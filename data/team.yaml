@@ -222,6 +222,7 @@ research_interns:
       - wang2025agent
       - hu2026evaluating
       - wang2026evaluating
+      - peng2026tui
 
   - name_en: "Xinchen Wang"
     name_zh: "王欣辰"
@@ -303,6 +304,7 @@ research_interns:
 
 # Shared across members. Use a project name or a short description of the topic.
 paper_short_names:
+  peng2026tui: { en: "TUI testing", zh: "终端用户界面测试" }
   li2027memory: { en: "Agent memory", zh: "智能体记忆复用" }
   gao2026more: { en: "Turn control", zh: "轮次控制" }
   ma2026tool: { en: "Issue localisation", zh: "工具交互式问题定位" }

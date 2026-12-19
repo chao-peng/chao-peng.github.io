@@ -1,6 +1,12 @@
 featured:
   - area: LLM4SE
     publications:
+      - bibkey: peng2026tui
+        introduction_en: "Compares how well four language models and random testing uncover crashes in 197 terminal applications."
+        introduction_zh: "在 197 个终端应用中，比较四种大语言模型引导的测试与随机测试发现崩溃问题的能力。"
+      - bibkey: lyu2026practitioners
+        introduction_en: "Draws on 20 interviews and 80 survey responses to show how teams use evaluation results to guide the development of software engineering agents."
+        introduction_zh: "结合对 20 位从业者的访谈和 80 份问卷，分析团队如何根据评测结果改进软件工程智能体。"
       - bibkey: zhang2026tracemetis
         introduction_en: "Turns agent logs into goal trees that readers can explore down to the original actions."
         introduction_zh: "把智能体日志整理成目标树，读者可以从每个目标回溯到具体操作。"

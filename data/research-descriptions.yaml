@@ -56,3 +56,4 @@ zhang2026when: EffiRAG 利用图结构定位相关段落，再依据原文回答
 peng2017fenics: 分析 FEniCS 的性能，并将用于电子结构计算的 miniDFT 移植到 GPU 集群。
 peng2021automated: 通过评估测试有效性和有针对性地生成测试用例，改进 GPU 内核的自动化测试。
 zhang2026tracemetis: TraceMetis 按目标整理智能体日志中的操作，让读者看清智能体为实现某个目标做过哪些尝试、何时改变了方法，并能回到原始记录查看细节。
+wu2027autorefactor: AutoRefactor 通过回放历史重构操作建立示例库，选取相似示例引导大语言模型生成可执行的重构方案，再通过编译和回归测试检查代码改动。

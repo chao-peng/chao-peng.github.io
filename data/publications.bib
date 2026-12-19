@@ -740,15 +740,17 @@
   misc_description={Investigates whether LLM agents can learn from past failures to achieve functionality-correct code repository setup.}
 }
 
-@article{lyu2026practitioners,
+@inproceedings{lyu2026practitioners,
   title={How Do Practitioners Build SE Agents? Insights from a Mixed-Methods Study},
   author={Lyu, Yunbo and Williams, David and Shi, Jieke and Sun, Zhensu and Peng, Chao and Yang, Zhou and Sarro, Federica and Lo, David},
-  journal={arXiv preprint arXiv:2607.10856},
-  year={2026},
-  month={7},
+  corresponding_authors={Sun, Zhensu},
+  booktitle={49th IEEE/ACM International Conference on Software Engineering},
+  year={2027},
+  month={4},
   url={https://arxiv.org/abs/2607.10856},
   pdf={publication/arxiv26practitioners/arxiv26practitioners.pdf},
-  misc_ccf={arxiv},
+  misc_prefix={ICSE},
+  misc_ccf={A},
   topics={LLM4SE, SoftwareAgents},
   misc_description={Characterises how practitioners build software engineering agents through interviews and a survey of real-world teams.}
 }
@@ -769,17 +771,17 @@
   misc_description={Proposes the horizon residual to distinguish genuine long-horizon degradation from failures predicted by matched short-stage performance.}
 }
 
-@article{peng2026tui,
+@inproceedings{peng2026tui,
   title={Can LLMs Test Terminal User Interfaces?},
   author={Peng, Chao and Hu, Ruida and Rajan, Ajitha and Bissyandé, Tegawendé F. and Klein, Jacques and Gao, Cuiyun},
-  journal={arXiv preprint arXiv:2608.03743},
-  year={2026},
-  month={8},
-  day={4},
+  booktitle={49th IEEE/ACM International Conference on Software Engineering},
+  year={2027},
+  month={4},
   url={https://arxiv.org/abs/2608.03743},
   pdf={publication/arxiv26tui/arxiv26tui.pdf},
   code={https://github.com/tui-testing/tuibot},
-  misc_ccf={arxiv},
+  misc_prefix={ICSE},
+  misc_ccf={A},
   first_authors={Peng, Chao and Hu, Ruida},
   topics={LLM4SE, SoftwareAgents, SoftwareTesting, BenchmarkEvaluation},
   misc_description={Benchmarks LLM-guided testing across real-world terminal user interfaces and shows that strong random baselines, launch-input generation, and interaction efficiency matter more than model choice.}
@@ -859,7 +861,6 @@
   booktitle={AAAI Conference on Artificial Intelligence},
   year={2027},
   month={2},
-  note={Accepted to the Main Technical Track},
   url={https://openreview.net/forum?id=vWNgH5a5zg},
   misc_prefix={AAAI},
   misc_ccf={A},
@@ -883,4 +884,16 @@
   misc_ccf={arxiv},
   topics={LLM4SE, SoftwareAgents},
   misc_description={TraceMetis groups actions from an agent’s log by the goals they served. Readers can follow a goal through failed attempts and changes of approach, then inspect the original actions.}
+}
+
+@inproceedings{wu2027autorefactor,
+  title={{AutoRefactor}: Towards Reliable Code Refactoring via Historical Refactoring Replay and Sketch-Driven Navigation},
+  author={Wu, Di and Shi, Lin and Jiao, MingYang and Cai, Leyan and Peng, Chao and Bian, Pan and Liang, Guangtai and Zhang, Li},
+  booktitle={49th IEEE/ACM International Conference on Software Engineering},
+  year={2027},
+  month={4},
+  misc_prefix={ICSE},
+  misc_ccf={A},
+  topics={LLM4SE, CodeGeneration},
+  misc_description={AutoRefactor replays past refactorings to build a library of examples. It uses similar examples to guide a language model as it drafts an executable refactoring plan, then checks the changes by compiling the code and running regression tests.}
 }
