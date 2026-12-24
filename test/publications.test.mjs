@@ -75,6 +75,41 @@ test('author annotations preserve distinct names and separately credited corresp
   assert.match(renderAuthors(paper, 'zh'), /通讯作者：He Ye/);
 });
 
+test('catalogue separates conference tracks from ranks and keeps workshop labels intact', () => {
+  for (const lang of ['en', 'zh']) {
+    const catalog = renderPublications(papers, metadata, lang);
+    const byKey = new Map(
+      [...catalog.matchAll(/<article class="publication-card" id="([^"]+)"[^>]*>\s*<div class="paper-meta">([\s\S]*?)<\/div>/g)]
+        .map(([, key, meta]) => [key, meta]),
+    );
+    assert.equal(byKey.size, papers.length);
+    for (const { key, misc_ccf: rank } of papers) {
+      const meta = byKey.get(key);
+      if (rank?.endsWith('_event')) {
+        const note = lang === 'zh'
+          ? `CCF-${rank[0]} 会议的配套论文`
+          : `Companion of a CCF-${rank[0]} conference`;
+        assert.ok(meta.includes(`<span class="companion-note">${note}</span>`), key);
+        assert.doesNotMatch(meta, /rank-badge/, key);
+      } else {
+        assert.doesNotMatch(meta, /companion-note/, key);
+        if (rank && rank !== 'arxiv')
+          assert.ok(meta.includes(`class="rank-badge rank-${rank.toLowerCase()}">CCF-${rank}</span>`), key);
+      }
+    }
+    for (const key of ['sun2025bridging', 'xu2025scalable']) {
+      assert.match(byKey.get(key), /class="venue-badge">EMNLP&#39;26<\/span><span class="track-badge">Findings<\/span>/);
+      assert.match(byKey.get(key), /companion-note">[^<]*CCF-B/);
+    }
+    assert.match(byKey.get('hu2025benchmarking'), /class="track-badge">Industry Track<\/span>/);
+    assert.match(byKey.get('chu2026terminalworld'), /class="track-badge">E&amp;D<\/span>/);
+    const workshop = byKey.get('peng2020automated');
+    assert.match(workshop, /class="venue-badge">PPoPP&#39;20 Workshops<\/span>/);
+    assert.doesNotMatch(workshop, /track-badge/);
+    assert.match(workshop, /companion-note">[^<]*CCF-A/);
+  }
+});
+
 test('localized catalog and curated sections retain all papers, actions, and introductions', () => {
   for (const lang of ['en', 'zh']) {
     const catalog = renderPublications(papers, metadata, lang);
@@ -89,7 +124,7 @@ test('localized catalog and curated sections retain all papers, actions, and int
     );
     assert.equal(
       (catalog.match(/class="rank-badge /g) || []).length,
-      papers.filter((p) => p.misc_ccf).length,
+      papers.filter((p) => p.misc_ccf && !p.misc_ccf.endsWith('_event')).length,
     );
     const selections = metadata.featured.flatMap((group) => group.publications);
     assert.match(featured, /<input\b[^>]*aria-controls="featured-groups"[^>]*\bchecked\b/);

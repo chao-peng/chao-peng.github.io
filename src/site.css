@@ -573,6 +573,7 @@ h2 {
 }
 .pinned-badge,
 .venue-badge,
+.track-badge,
 .rank-badge,
 .award-badge,
 .citation-prefix {
@@ -587,6 +588,7 @@ h2 {
 .pinned-badge,
 .rank-badge,
 .venue-badge,
+.track-badge,
 .citation-prefix {
   padding: 3px 6px;
   font: 550 11px/1.4 var(--mono);
@@ -1132,11 +1134,31 @@ footer {
   border-color: #9b7fba;
   box-shadow: 0 0 0 2px #e8def0;
 }
-.paper-meta {
+.paper-meta,
+.venue-tags {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   gap: 6px;
+}
+.paper-meta {
   margin-bottom: 9px;
+}
+.track-badge {
+  color: #614785;
+  border-color: color-mix(in srgb, currentColor 45%, var(--white));
+}
+.paper-meta .rank-badge:not(.rank-arxiv),
+.companion-note {
+  margin-inline-start: auto;
+  text-align: end;
+}
+.companion-note {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 450;
+  line-height: 1.4;
+  text-wrap: balance;
 }
 .publication-card:has(.paper-brief) {
   cursor: pointer;

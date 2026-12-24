@@ -1,6 +1,6 @@
 import { esc, inline, paperTrigger } from './shared.mjs';
 import { renderPaperPopovers } from './paper-popovers.mjs';
-import { citationLabels } from './publications.mjs';
+import { citationLabels, venueParts } from './publications.mjs';
 
 const citationPattern = /\[\[([\w:.-]+)\]\]/g;
 const languages = ['en', 'zh'];
@@ -87,9 +87,8 @@ export function validateResearch(research, papers) {
 }
 
 function researchLabel(paper) {
-  const prefix = (paper.misc_prefix || paper.prefix).split(/\s*['’]\s*\d{2}/)[0].trim();
-  const venue = /^arxiv/i.test(paper.journal || '') ? 'arXiv' : prefix;
-  return `${venue}'${String(paper.year).slice(-2)}`;
+  if (/^arxiv/i.test(paper.journal || '')) return `arXiv'${String(paper.year).slice(-2)}`;
+  return venueParts(paper.prefix || paper.misc_prefix).venue;
 }
 
 export function renderResearch(research, papers, lang, descriptions = {}) {

@@ -78,6 +78,7 @@ test('both narratives cover the categorized bibliography, including translated d
       expected.length,
     );
     assert.doesNotMatch(html, /\[\[[\w:.-]+\]\]/);
+    assert.match(html, /data-citation="peng2020automated"[^>]*>PPoPP&#39;20 Workshops<\/a>/);
   }
 });
 
