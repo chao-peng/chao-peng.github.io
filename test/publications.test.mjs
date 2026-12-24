@@ -91,10 +91,14 @@ test('catalogue separates conference tracks from ranks and keeps workshop labels
           : `Associated with a CCF-${rank[0]} conference`;
         assert.ok(meta.includes(`<span class="companion-note">${note}</span>`), key);
         assert.doesNotMatch(meta, /rank-badge/, key);
+        assert.match(meta, /class="venue-badge"[\s\S]*class="companion-note"/, key);
       } else {
         assert.doesNotMatch(meta, /companion-note/, key);
-        if (rank && rank !== 'arxiv')
-          assert.ok(meta.includes(`class="rank-badge rank-${rank.toLowerCase()}">CCF-${rank}</span>`), key);
+        if (rank && rank !== 'arxiv') {
+          const badge = `<span class="rank-badge rank-${rank.toLowerCase()}">CCF-${rank}</span>`;
+          assert.ok(meta.includes(badge), key);
+          assert.ok(meta.indexOf(badge) < meta.indexOf('venue-badge'), key);
+        }
       }
     }
     for (const key of ['sun2025bridging', 'xu2025scalable']) {

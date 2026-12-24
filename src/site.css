@@ -1148,12 +1148,9 @@ footer {
   color: #614785;
   border-color: color-mix(in srgb, currentColor 45%, var(--white));
 }
-.paper-meta .rank-badge:not(.rank-arxiv),
 .companion-note {
   margin-inline-start: auto;
   text-align: end;
-}
-.companion-note {
   color: var(--muted);
   font-size: 12px;
   font-weight: 450;

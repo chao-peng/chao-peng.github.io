@@ -198,20 +198,23 @@ export function venueParts(prefix) {
   return { venue: match[1], track: match[2] };
 }
 
-function ranking(paper, lang) {
+function catalogMeta(paper, lang) {
+  const { venue, track } = venueParts(paper.prefix);
+  const trackBadge = track ? `<span class="track-badge">${esc(track)}</span>` : '';
+  const tags = `<span class="venue-tags"><span class="venue-badge">${esc(venue)}</span>${trackBadge}</span>`;
   const rank = String(paper.misc_ccf || '');
   if (rank.toLowerCase() === 'arxiv')
-    return '<span class="rank-badge rank-arxiv">arXiv</span>';
+    return `${tags}<span class="rank-badge rank-arxiv">arXiv</span>`;
   const match = /^([ABC])(_event)?$/.exec(rank);
-  if (!match) return '';
+  if (!match) return tags;
   const [, grade, event] = match;
   if (event) {
     const note = lang === 'zh'
       ? `关联主会为 CCF-${grade} 类会议`
       : `Associated with a CCF-${grade} conference`;
-    return `<span class="companion-note">${note}</span>`;
+    return `${tags}<span class="companion-note">${note}</span>`;
   }
-  return `<span class="rank-badge rank-${grade.toLowerCase()}">CCF-${grade}</span>`;
+  return `<span class="rank-badge rank-${grade.toLowerCase()}">CCF-${grade}</span>${tags}`;
 }
 
 export function paperBrief(paper, lang, descriptions = {}) {
@@ -228,13 +231,8 @@ function catalogCard(paper, lang, ownerName, searchText, descriptions) {
     : '';
   const brief = paperBrief(paper, lang, descriptions);
   const briefLabel = lang === 'zh' ? '论文简介' : 'Brief description';
-  const { venue, track } = venueParts(paper.prefix);
-  const trackBadge = track ? `<span class="track-badge">${esc(track)}</span>` : '';
   return `<article class="publication-card" id="${esc(paper.key)}" data-topics="${esc(paper.topics.join(' '))}" data-search="${esc(searchText)}">
-    <div class="paper-meta">
-      <span class="venue-tags"><span class="venue-badge">${esc(venue)}</span>${trackBadge}</span>
-      ${ranking(paper, lang)}
-    </div>
+    <div class="paper-meta">${catalogMeta(paper, lang)}</div>
     <h3>${esc(paper.title)}</h3>
     <p class="paper-authors">${renderAuthors(paper, lang, ownerName)}</p>
     <p class="paper-venue">${esc(paper.venue)}${pageText}</p>
