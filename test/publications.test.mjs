@@ -87,8 +87,8 @@ test('catalogue separates conference tracks from ranks and keeps workshop labels
       const meta = byKey.get(key);
       if (rank?.endsWith('_event')) {
         const note = lang === 'zh'
-          ? `CCF-${rank[0]} 会议的配套论文`
-          : `Companion of a CCF-${rank[0]} conference`;
+          ? `关联主会为 CCF-${rank[0]} 类会议`
+          : `Associated with a CCF-${rank[0]} conference`;
         assert.ok(meta.includes(`<span class="companion-note">${note}</span>`), key);
         assert.doesNotMatch(meta, /rank-badge/, key);
       } else {

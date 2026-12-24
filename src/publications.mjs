@@ -207,8 +207,8 @@ function ranking(paper, lang) {
   const [, grade, event] = match;
   if (event) {
     const note = lang === 'zh'
-      ? `CCF-${grade} 会议的配套论文`
-      : `Companion of a CCF-${grade} conference`;
+      ? `关联主会为 CCF-${grade} 类会议`
+      : `Associated with a CCF-${grade} conference`;
     return `<span class="companion-note">${note}</span>`;
   }
   return `<span class="rank-badge rank-${grade.toLowerCase()}">CCF-${grade}</span>`;
